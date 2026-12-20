@@ -1281,7 +1281,7 @@ function C720PlayCtrl(e){
   reqRef=(0,qu.useRef)(0),
   fromRef=(0,qu.useRef)(from);fromRef.current=from;
   let ensure=async()=>{if(await startAudio(),!U.getState().started)throw Error(`no audio`)},
-  playFrom=at=>{
+  playFrom=(at,tries=0)=>{try{
     let idReq=++reqRef.current;setBusy(!0);
     let st=q.getState(),app=U.getState(),
     voices=st.voices.map((v,i)=>({body:i===0?app.body:Ht[v.body]??Ht.female,mute:v.mute,solo:v.solo,gain:typeof v.gain==`number`?v.gain:1}));
@@ -1297,7 +1297,7 @@ function C720PlayCtrl(e){
       accomp:st.acc.on?{notes:fu(st).notes,instrument:st.acc.instrument,cutoff:st.acc.cutoff,volume:st.acc.volume,reverb:st.acc.reverb?{room:st.acc.room,mix:st.acc.reverbMix}:null,soft:st.acc.soft}:void 0,
       settings:{source:app.source,artic:app.artic,tipFree:app.tipFree},
       onStatus:msg=>reqRef.current===idReq&&onStatus?.(msg,``)
-    }).catch(err=>onStatus?.(err?.message??`Errore audio`,`err`)).finally(()=>reqRef.current===idReq&&setBusy(!1));
+    }).then(r=>{if(r===!1&&tries<2&&reqRef.current===idReq)setTimeout(()=>{if(reqRef.current===idReq)playFrom(at,tries+1)},60)}).catch(err=>onStatus?.(err?.message??`Errore audio`,`err`)).finally(()=>reqRef.current===idReq&&setBusy(!1))}catch(err){reqRef.current++;setBusy(!1);onStatus?.(err?.message??`Errore audio`,`err`)}
   },
   stop=()=>{reqRef.current++;setBusy(!1);Ir()},
   toggle=()=>isSeqPlaying||busy?stop():playFrom(fromRef.current);
