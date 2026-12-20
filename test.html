@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test analisi dissonanze</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+  li.ok { color: #1a7f37; } li.ko { color: #b42318; font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>Test analisi dissonanze</h1>
+<ul id="out"></ul>
+<script type="module">
+import { analyze } from './analisi-dissonanze.mjs';
+
+const out = document.getElementById('out');
+const n = (id, pitch, start, dur = 1) => ({ id, pitch, start, dur });
+const redIds = r => [...r.red.keys()].sort();
+const eq = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+
+const tests = [
+  ['fa sotto sol: rosso il fa', () => {
+    const r = analyze({ voices: [[n('sol', 67, 0)], [n('fa', 65, 0)]] });
+    return eq(redIds(r), ['fa']) && r.red.get('fa') === 1;
+  }],
+  ['sol-re-do: rosso il do', () => eq(redIds(analyze({ voices: [[n('sol', 67, 0)], [n('re', 62, 0)], [n('do', 60, 0)]] })), ['do'])],
+  ['do in ottava alta: rosso il re (più grave)', () => eq(redIds(analyze({ voices: [[n('sol', 67, 0)], [n('re', 62, 0)], [n('do', 72, 0)]] })), ['re'])],
+  ['bordone: intensità decrescenti', () => {
+    const r = analyze({ voices: [[n('b0', 71, 0), n('b1', 71, 1), n('b2', 71, 2), n('b3', 71, 3)], [n('c', 60, -1, 5)]] });
+    return r.red.get('b0') === 1 && r.red.get('b1') === 0.75 && r.red.get('b2') === 0.5 && r.red.get('b3') === 0.3;
+  }],
+  ['sospensione: nessun rosso, arancione pallido', () => {
+    const r = analyze({ voices: [[n('e', 64, -1), n('d', 62, 0)], [n('c', 60, -1, 2)]] });
+    return r.red.size === 0 && eq([...r.pale], ['c']);
+  }],
+  ['fuori armonia: rosso', () => eq(redIds(analyze({ voices: [[n('fs', 66, 0)]] })), ['fs'])],
+  ['quinte parallele: arancione su entrambe', () => {
+    const r = analyze({ voices: [[n('c5', 72, 0), n('d5', 74, 1)], [n('f4', 65, 0), n('g4', 67, 1)]] });
+    return eq([...r.orange].sort(), ['d5', 'g4']) && r.red.size === 0;
+  }],
+  ['moto contrario: nessun arancione', () => {
+    const r = analyze({ voices: [[n('c5', 72, 0), n('d5', 74, 1)], [n('g4', 67, 0), n('f4', 65, 1)]] });
+    return r.orange.size === 0;
+  }],
+];
+
+let ko = 0;
+for (const [name, fn] of tests) {
+  let ok = false;
+  try { ok = fn(); } catch (e) { ok = false; }
+  if (!ok) ko++;
+  out.insertAdjacentHTML('beforeend', `<li class="${ok ? 'ok' : 'ko'}">${ok ? 'OK' : 'ERRORE'} — ${name}</li>`);
+}
+out.insertAdjacentHTML('beforeend', `<li><strong>${ko === 0 ? 'Tutti i test superati' : ko + ' test falliti'}</strong></li>`);
+</script>
+</body>
+</html>
