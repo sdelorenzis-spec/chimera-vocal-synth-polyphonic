@@ -1502,62 +1502,110 @@ function C720DissToggle(){
 function c720MaxVoices(){let u=U.getState();if(!u.unlocked)return 1;return u.role===`teacher`?12:3}
 const c720Gen=(()=>{
 // Analisi degli accordi per battito. Funzione pura, senza dipendenze.
-// Stesso criterio di punteggio dell'analisi per battuta dell'app (Dl), applicato al battito.
-// Input: notes = [{ pitch, start, dur }] di TUTTE le voci (in battiti di semiminima),
-//        beatLen = durata di un battito in semiminime (1 per 2/4,3/4,4/4; 0.5 per 3/8; 1.5 per 6/8),
-//        totalBeats = lunghezza del brano in battiti.
-// Output: { chords: [{root,q}|null per battito], changes: [indici di battito dove l'accordo cambia] }
+// Per ogni battito valuta quanto ogni accordo spiega le note che suonano (tutte le voci),
+// poi cerca la sequenza di accordi migliore per tutto il brano: un cambio di accordo
+// costa una penalità proporzionale alle note del battito. Così l'armonia cambia solo
+// quando le note lo richiedono davvero, e un accordo che copre più note resta.
+// Input: notes = [{ pitch, start, dur }] di tutte le voci (in semiminime),
+//        beatLen = durata di un battito in semiminime (1, 0.5 per 3/8, 1.5 per 6/8),
+//        totalBeats = lunghezza del brano in semiminime, change = costo relativo di un cambio.
+// Output: { chords: [{root,q}|null per battito], changes: [indici dei battiti con cambio] }
 
 const CHORD_TYPES = {
   maj: [0, 4, 7], min: [0, 3, 7], 7: [0, 4, 7, 10], maj7: [0, 4, 7, 11],
   m7: [0, 3, 7, 10], dim: [0, 3, 6], sus4: [0, 5, 7],
 };
 
-function analyzeBeats({ notes, beatLen = 1, totalBeats }) {
+// preferenza per tipo: l'accordo perfetto batte il sospeso a parità di note spiegate
+const QPREF = { maj: 0.1, min: 0.1, 7: 0.05, maj7: 0.05, m7: 0.05, dim: 0, sus4: -0.1 };
+
+function analyzeBeats({ notes, beatLen = 1, totalBeats, change = 2.0 }) {
   const n = Math.ceil(totalBeats / beatLen - 1e-9);
-  const chords = [];
-  const changes = [];
-  let prev = null;
+  const states = [];
+  for (let root = 0; root < 12; root++) for (const q of Object.keys(CHORD_TYPES)) {
+    states.push({ root, q, tones: CHORD_TYPES[q].map(i => (root + i) % 12) });
+  }
+  const S = states.length;
+
+  // punteggio di ogni accordo su ogni battito (null = battito senza note)
+  const score = new Array(n), weight = new Float64Array(n);
   for (let k = 0; k < n; k++) {
     const t0 = k * beatLen, t1 = t0 + beatLen;
     const w = new Array(12).fill(0);
     let bassPitch = Infinity, bassPc = -1;
+    const beatPcs = new Set();
     for (const nt of notes) {
       const a = Math.max(t0, nt.start), b = Math.min(t1, nt.start + nt.dur);
       if (b <= a + 1e-9) continue;
       const pc = ((nt.pitch % 12) + 12) % 12;
       let o = b - a;
-      // una nota che attacca sul battito pesa di più
-      if (Math.abs(nt.start - t0) < 1e-9) o += 0.5;
+      if (Math.abs(nt.start - t0) < 1e-9) o += 0.5; // una nota che attacca sul battito pesa di più
       w[pc] += o;
+      beatPcs.add(pc);
       if (nt.pitch < bassPitch) { bassPitch = nt.pitch; bassPc = pc; }
     }
     if (bassPc >= 0) w[bassPc] += 0.5;
     const u = w.reduce((s, x) => s + x, 0);
-    if (u === 0) { // nessuna nota: l'armonia resta
-      chords.push(prev);
-      continue;
+    weight[k] = u;
+    if (u === 0) { score[k] = null; continue; }
+    const sc = new Float64Array(S);
+    for (let s = 0; s < S; s++) {
+      const { root, tones } = states[s];
+      let r = 0;
+      for (let pc = 0; pc < 12; pc++) r += tones.includes(pc) ? w[pc] : -0.3 * w[pc];
+      r -= 0.15 * u * tones.filter(pc => w[pc] === 0).length; // note dell'accordo assenti
+      r += 0.25 * w[root];                                    // fondamentale che suona
+      r += QPREF[states[s].q] * u;                            // preferenza per il tipo
+      // il basso favorisce il proprio accordo, ma solo con una melodia diversa sopra (pedale)
+      if (root === bassPc && beatPcs.size > 1) r += 1.0 * u;
+      sc[s] = r;
     }
-    let best = null, bestScore = -Infinity;
-    for (let root = 0; root < 12; root++) {
-      for (const q of Object.keys(CHORD_TYPES)) {
-        const tones = CHORD_TYPES[q].map(i => (root + i) % 12);
-        let r = 0;
-        for (let pc = 0; pc < 12; pc++) r += tones.includes(pc) ? w[pc] : -0.6 * w[pc];
-        // penalità per note dell'accordo che non suonano affatto
-        r -= 0.15 * u * tones.filter(pc => w[pc] === 0).length;
-        // leggero favore alla fondamentale che suona
-        r += 0.25 * w[root];
-        // continuità: stesso accordo del battito precedente
-        // il basso favorisce il proprio accordo: pedali e note sopra il basso
-        if (root === bassPc) r += 1.0 * u;
-        if (prev && prev.root === root && prev.q === q) r += 0.35 * u;
-        if (r > bestScore) { bestScore = r; best = { root, q }; }
+    score[k] = sc;
+  }
+
+  // sequenza migliore (Viterbi): punteggio per battito meno la penalità dei cambi
+  if (n === 0) return { chords: [], changes: [] };
+  let dp = new Float64Array(S);
+  const back = new Array(n);
+  for (let k = 0; k < n; k++) {
+    if (k === 0) { if (score[0]) dp = Float64Array.from(score[0]); back[0] = null; continue; }
+    const prevDp = dp;
+    // migliore e secondo migliore del passo precedente, per il cambio
+    let b1 = 0, b2 = -1;
+    for (let s = 1; s < S; s++) if (prevDp[s] > prevDp[b1]) b1 = s;
+    for (let s = 0; s < S; s++) if (s !== b1 && (b2 < 0 || prevDp[s] > prevDp[b2])) b2 = s;
+    const sc = score[k];
+    const next = new Float64Array(S), from = new Int16Array(S);
+    if (!sc) { // battito senza note: l'accordo resta
+      for (let s = 0; s < S; s++) { next[s] = prevDp[s]; from[s] = s; }
+    } else {
+      const pen = change * weight[k];
+      for (let s = 0; s < S; s++) {
+        const stay = prevDp[s];
+        const sw = s === b1 ? prevDp[b2] - pen : prevDp[b1] - pen;
+        const sFrom = sw > stay ? (s === b1 ? b2 : b1) : s;
+        next[s] = (sw > stay ? sw : stay) + sc[s];
+        from[s] = sFrom;
       }
     }
-    chords.push(best);
-    if (prev === null || best.root !== prev.root || best.q !== prev.q) changes.push(k);
-    prev = best;
+    dp = next;
+    back[k] = from;
+  }
+  // ricostruzione all'indietro
+  let cur = 0;
+  for (let s = 1; s < S; s++) if (dp[s] > dp[cur]) cur = s;
+  const path = new Array(n);
+  for (let k = n - 1; k >= 0; k--) {
+    path[k] = cur;
+    if (back[k]) cur = back[k][cur];
+  }
+  const chords = path.map((s, k) => (score[k] ? { root: states[s].root, q: states[s].q } : (k === 0 ? null : chordAt(path[k - 1]))));
+  function chordAt(s) { return { root: states[s].root, q: states[s].q }; }
+  const changes = [];
+  for (let k = 0; k < n; k++) {
+    if (chords[k] === null) continue;
+    const p = k > 0 ? chords[k - 1] : null;
+    if (!p || p.root !== chords[k].root || p.q !== chords[k].q) changes.push(k);
   }
   return { chords, changes };
 }
