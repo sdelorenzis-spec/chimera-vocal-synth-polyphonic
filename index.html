@@ -952,9 +952,9 @@ function fuCore(e){if(gu&&gu.notes===e.notes&&gu.acc===e.acc&&gu.meter===e.meter
   let endQ=e.notes.reduce((x,n)=>Math.max(x,n.start+n.dur),0),bars=Math.max(1,Math.ceil(endQ/barQ-1e-9)),beats=bars*bpb;
   let kk=Dl(e.notes,Il(e.notes)).key;let an=c720Gen.analyzeBeats({notes:e.notes,beatLen:beatQ,totalBeats:bars*barQ,barBeats:bpb,tonic:kk?kk.tonic:0,phraseEnds:Object.keys(e.acc.marks||{}).map(Number).filter(b=>b>0).map(b=>b-1)});let auto=an.chords;
   let ch=[];
-  for(let k=0;k<beats;k++){let bar=Math.floor(k/bpb),man=e.acc.chords[bar]?wl(e.acc.chords[bar]):null;ch.push(man??auto[k]??{root:0,q:`maj`})}
-  let segs=[];
-  for(let k=0;k<beats;k++){let c=ch[k],bar=Math.floor(k/bpb),last=segs[segs.length-1];if(last&&last.bar===bar&&last.chord.root===c.root&&last.chord.q===c.q)last.dur+=beatQ;else segs.push({bar,start:k*beatQ,dur:beatQ,chord:c})}
+  for(let k=0;k<beats;k++){let bar=Math.floor(k/bpb),man=e.acc.chords[bar]?wl(e.acc.chords[bar]):null;ch.push(man??auto[k]??null)}
+  let segs=[],gap=false;
+  for(let k=0;k<beats;k++){let c=ch[k],bar=Math.floor(k/bpb),last=segs[segs.length-1];if(!c){gap=true;continue}if(last&&!gap&&last.bar===bar&&last.chord.root===c.root&&last.chord.q===c.q)last.dur+=beatQ;else{segs.push({bar,start:k*beatQ,dur:beatQ,chord:c});gap=false}}
   let lead=Math.max(0,+(e.acc.lead||0));let notes=c720Gen.genSegments(segs,Al(e.acc.sections,e.acc.marks),or[e.acc.instrument].base,{lo:or[e.acc.instrument].lo,hi:or[e.acc.instrument].hi});if(lead)notes=notes.filter(x=>x.start>=lead);
   let chordsBar=[],autoBar=[];
   for(let b=0;b<bars;b++){chordsBar.push(ch[b*bpb]);autoBar.push(auto[b*bpb]??ch[b*bpb])}

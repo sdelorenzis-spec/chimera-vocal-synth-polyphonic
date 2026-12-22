@@ -98,6 +98,22 @@ The module is tested, but **not yet connected to the interface**. The test page 
 
 ---
 
+## Riconoscimenti / Acknowledgements
+
+**Italiano.** Il modulo di analisi degli accordi per battito (`analisi/analisi-accordi-battito.mjs`) e il generatore dell'accompagnamento per segmenti (`analisi/genera-accompagnamento.mjs`) si ispirano al lavoro di **SongDriver** (Zihao Wang, Kejun Zhang, Yuxing Wang e altri, Zhejiang University, ACM MM 2022): *"SongDriver: Real-time Music Accompaniment Generation without Logical Latency nor Exposure Bias"*, [doi:10.1145/3503161.3548368](https://doi.org/10.1145/3503161.3548368). Da quel lavoro abbiamo ripreso le idee di:
+- pesi delle note (note accentate, sincopate e più lunghe della battuta);
+- accordi di cadenza e accordi strutturali come riferimento per la frase;
+- texture di accompagnamento a pattern.
+
+Non abbiamo copiato codice né pesi del modello di SongDriver. Le regole sulla nota tenuta e sulla dominante prima della chiusura sono nostre, ispirate all'idea di accordo terminale del paper. Il codice di SongDriver è distribuito con licenza MIT (copyright di Zihao Wang): se in futuro ne riutilizzeremo porzioni, andrà mantenuto il relativo avviso di copyright.
+
+**English.** The per-beat chord analysis module (`analisi/analisi-accordi-battito.mjs`) and the segment-based accompaniment generator (`analisi/genera-accompagnamento.mjs`) are inspired by **SongDriver** (Zihao Wang, Kejun Zhang, Yuxing Wang and others, Zhejiang University, ACM MM 2022): *"SongDriver: Real-time Music Accompaniment Generation without Logical Latency nor Exposure Bias"*, [doi:10.1145/3503161.3548368](https://doi.org/10.1145/3503161.3548368). From that work we took the ideas of:
+- note weights (accented, syncopated and longer-than-bar notes);
+- cadence chords and structural chords as phrase references;
+- pattern-based accompaniment textures.
+
+We did not copy SongDriver's code or model weights. The rules for held tonic notes and for the dominant before a phrase ending are our own, inspired by the paper's idea of terminal chords. SongDriver's code is released under the MIT License (copyright Zihao Wang): if we reuse any portion of it in the future, its copyright notice must be kept.
+
 ## Licenza / License
 
 MIT. Vedi il file [LICENSE](LICENSE) del progetto originale e l'avviso di copyright di Jameson Hodge, che deve essere mantenuto.
