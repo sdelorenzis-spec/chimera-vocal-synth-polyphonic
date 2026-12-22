@@ -1946,7 +1946,7 @@ function C720Dock(e){
   activeNotes=notes.filter(n=>Math.max(0,n.voice|0)===activeV),
   sylList=(0,qu.useMemo)(()=>{
     if(!lyrText.trim())return[];
-    try{return Ze(lyrText,lang).map(x=>x.text)}catch{return lyrText.split(/[\s-]+/).filter(Boolean)}
+    try{return lyrText.trim().split(/\s+/).flatMap(w=>w.includes('+')?[w.replace(/\+/g,'')]:Ze(w,lang).map(x=>x.text))}catch{return lyrText.split(/[\s-]+/).filter(Boolean)}
   },[lyrText,lang]),
   nSyl=sylList.length,
   nNote=activeNotes.length,
