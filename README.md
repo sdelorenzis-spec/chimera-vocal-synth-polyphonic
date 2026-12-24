@@ -1,4 +1,4 @@
-# CHIMERA — versione polifonica per la scuola (C720)
+# CHIMERA — versione polifonica per la scuola
 
 Questo progetto è un fork di **[CHIMERA](https://github.com/jamesondh/chimera-vocal-synth)** di Jameson Hodge, distribuito con licenza MIT. Il codice originale resta sotto la sua licenza e il suo copyright; le modifiche e le aggiunte sono distribuite con la stessa licenza MIT.
 
