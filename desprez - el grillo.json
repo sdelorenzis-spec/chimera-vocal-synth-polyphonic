@@ -1,0 +1,7368 @@
+{
+  "format": "chimera-project",
+  "version": 1,
+  "savedAt": "2026-12-27T22:58:51.270Z",
+  "sequencer": {
+    "acc": {
+      "on": false,
+      "instrument": "liuto",
+      "cutoff": 2500,
+      "volume": 0.34,
+      "show": true,
+      "reverb": true,
+      "room": "sala",
+      "reverbMix": 0.3,
+      "soft": 0.7,
+      "sections": [
+        {
+          "id": "base",
+          "name": "Base",
+          "move": "tenuti",
+          "span": 1,
+          "step": 0.5,
+          "octave": 1,
+          "density": 1
+        }
+      ],
+      "marks": {},
+      "chords": {},
+      "arm": {
+        "r": "normale"
+      },
+      "locks": {}
+    },
+    "accBar": null,
+    "notes": [
+      {
+        "id": 891,
+        "pitch": 53,
+        "voice": 3,
+        "start": 0,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 892,
+        "pitch": 60,
+        "voice": 2,
+        "start": 0,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 893,
+        "pitch": 65,
+        "voice": 1,
+        "start": 0,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 894,
+        "pitch": 69,
+        "voice": 0,
+        "start": 0,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 895,
+        "pitch": 55,
+        "voice": 3,
+        "start": 4,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 896,
+        "pitch": 59,
+        "voice": 2,
+        "start": 4,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 897,
+        "pitch": 62,
+        "voice": 1,
+        "start": 4,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 898,
+        "pitch": 67,
+        "voice": 0,
+        "start": 4,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 899,
+        "pitch": 50,
+        "voice": 3,
+        "start": 6,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 900,
+        "pitch": 57,
+        "voice": 2,
+        "start": 6,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 901,
+        "pitch": 62,
+        "voice": 1,
+        "start": 6,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 902,
+        "pitch": 65,
+        "voice": 0,
+        "start": 6,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 903,
+        "pitch": 59,
+        "voice": 2,
+        "start": 7.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 904,
+        "pitch": 48,
+        "voice": 3,
+        "start": 8,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 905,
+        "pitch": 55,
+        "voice": 1,
+        "start": 8,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 906,
+        "pitch": 60,
+        "voice": 2,
+        "start": 8,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 907,
+        "pitch": 64,
+        "voice": 0,
+        "start": 8,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 908,
+        "pitch": 43,
+        "voice": 3,
+        "start": 11,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 909,
+        "pitch": 59,
+        "voice": 2,
+        "start": 11,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 910,
+        "pitch": 62,
+        "voice": 1,
+        "start": 11,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 911,
+        "pitch": 67,
+        "voice": 0,
+        "start": 11,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 912,
+        "pitch": 43,
+        "voice": 3,
+        "start": 12,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 913,
+        "pitch": 59,
+        "voice": 2,
+        "start": 12,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 914,
+        "pitch": 62,
+        "voice": 1,
+        "start": 12,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 915,
+        "pitch": 67,
+        "voice": 0,
+        "start": 12,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 916,
+        "pitch": 43,
+        "voice": 3,
+        "start": 13,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 917,
+        "pitch": 59,
+        "voice": 2,
+        "start": 13,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 918,
+        "pitch": 62,
+        "voice": 1,
+        "start": 13,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 919,
+        "pitch": 67,
+        "voice": 0,
+        "start": 13,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 920,
+        "pitch": 43,
+        "voice": 3,
+        "start": 13.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 921,
+        "pitch": 59,
+        "voice": 2,
+        "start": 13.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 922,
+        "pitch": 62,
+        "voice": 1,
+        "start": 13.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 923,
+        "pitch": 67,
+        "voice": 0,
+        "start": 13.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 924,
+        "pitch": 50,
+        "voice": 3,
+        "start": 14,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 925,
+        "pitch": 57,
+        "voice": 2,
+        "start": 14,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 926,
+        "pitch": 62,
+        "voice": 1,
+        "start": 14,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 927,
+        "pitch": 66,
+        "voice": 0,
+        "start": 14,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 928,
+        "pitch": 50,
+        "voice": 3,
+        "start": 15,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 929,
+        "pitch": 57,
+        "voice": 2,
+        "start": 15,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 930,
+        "pitch": 62,
+        "voice": 1,
+        "start": 15,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 931,
+        "pitch": 66,
+        "voice": 0,
+        "start": 15,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 932,
+        "pitch": 43,
+        "voice": 3,
+        "start": 16,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 933,
+        "pitch": 55,
+        "voice": 2,
+        "start": 16,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 934,
+        "pitch": 62,
+        "voice": 1,
+        "start": 16,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 935,
+        "pitch": 67,
+        "voice": 0,
+        "start": 16,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 936,
+        "pitch": 43,
+        "voice": 3,
+        "start": 18,
+        "dur": 1,
+        "syl": "re"
+      },
+      {
+        "id": 937,
+        "pitch": 55,
+        "voice": 2,
+        "start": 18,
+        "dur": 1,
+        "syl": "re"
+      },
+      {
+        "id": 938,
+        "pitch": 62,
+        "voice": 1,
+        "start": 18,
+        "dur": 1,
+        "syl": "re"
+      },
+      {
+        "id": 939,
+        "pitch": 67,
+        "voice": 0,
+        "start": 18,
+        "dur": 1,
+        "syl": "re"
+      },
+      {
+        "id": 940,
+        "pitch": 43,
+        "voice": 3,
+        "start": 19,
+        "dur": 1,
+        "syl": "Che"
+      },
+      {
+        "id": 941,
+        "pitch": 55,
+        "voice": 2,
+        "start": 19,
+        "dur": 1,
+        "syl": "Che"
+      },
+      {
+        "id": 942,
+        "pitch": 62,
+        "voice": 1,
+        "start": 19,
+        "dur": 1,
+        "syl": "Che"
+      },
+      {
+        "id": 943,
+        "pitch": 67,
+        "voice": 0,
+        "start": 19,
+        "dur": 1,
+        "syl": "Che"
+      },
+      {
+        "id": 944,
+        "pitch": 48,
+        "voice": 3,
+        "start": 20,
+        "dur": 1,
+        "syl": "tie⁠⁣"
+      },
+      {
+        "id": 945,
+        "pitch": 55,
+        "voice": 2,
+        "start": 20,
+        "dur": 1,
+        "syl": "tie⁠⁣"
+      },
+      {
+        "id": 946,
+        "pitch": 64,
+        "voice": 1,
+        "start": 20,
+        "dur": 1,
+        "syl": "tie⁠⁣"
+      },
+      {
+        "id": 947,
+        "pitch": 67,
+        "voice": 0,
+        "start": 20,
+        "dur": 1,
+        "syl": "tie⁠⁣"
+      },
+      {
+        "id": 948,
+        "pitch": 48,
+        "voice": 3,
+        "start": 21,
+        "dur": 1,
+        "syl": "ne"
+      },
+      {
+        "id": 949,
+        "pitch": 55,
+        "voice": 2,
+        "start": 21,
+        "dur": 1,
+        "syl": "ne"
+      },
+      {
+        "id": 950,
+        "pitch": 64,
+        "voice": 1,
+        "start": 21,
+        "dur": 1,
+        "syl": "ne"
+      },
+      {
+        "id": 951,
+        "pitch": 67,
+        "voice": 0,
+        "start": 21,
+        "dur": 1,
+        "syl": "ne"
+      },
+      {
+        "id": 952,
+        "pitch": 48,
+        "voice": 3,
+        "start": 22,
+        "dur": 1,
+        "syl": "lon⁣"
+      },
+      {
+        "id": 953,
+        "pitch": 60,
+        "voice": 2,
+        "start": 22,
+        "dur": 1,
+        "syl": "lon⁣"
+      },
+      {
+        "id": 954,
+        "pitch": 64,
+        "voice": 1,
+        "start": 22,
+        "dur": 1,
+        "syl": "lon⁣"
+      },
+      {
+        "id": 955,
+        "pitch": 67,
+        "voice": 0,
+        "start": 22,
+        "dur": 1,
+        "syl": "lon⁣"
+      },
+      {
+        "id": 956,
+        "pitch": 48,
+        "voice": 3,
+        "start": 23,
+        "dur": 1,
+        "syl": "go"
+      },
+      {
+        "id": 957,
+        "pitch": 60,
+        "voice": 2,
+        "start": 23,
+        "dur": 1,
+        "syl": "go"
+      },
+      {
+        "id": 958,
+        "pitch": 64,
+        "voice": 1,
+        "start": 23,
+        "dur": 1,
+        "syl": "go"
+      },
+      {
+        "id": 959,
+        "pitch": 67,
+        "voice": 0,
+        "start": 23,
+        "dur": 1,
+        "syl": "go"
+      },
+      {
+        "id": 960,
+        "pitch": 48,
+        "voice": 3,
+        "start": 24,
+        "dur": 12,
+        "syl": "ve⁠r⁣"
+      },
+      {
+        "id": 961,
+        "pitch": 60,
+        "voice": 2,
+        "start": 24,
+        "dur": 1.5,
+        "syl": "ve⁠r⁣"
+      },
+      {
+        "id": 962,
+        "pitch": 64,
+        "voice": 1,
+        "start": 24,
+        "dur": 2,
+        "syl": "ve⁠r⁣"
+      },
+      {
+        "id": 963,
+        "pitch": 67,
+        "voice": 0,
+        "start": 24,
+        "dur": 12,
+        "syl": "ve⁠r⁣"
+      },
+      {
+        "id": 964,
+        "pitch": 62,
+        "voice": 2,
+        "start": 25.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 965,
+        "pitch": 60,
+        "voice": 1,
+        "start": 26,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 966,
+        "pitch": 64,
+        "voice": 2,
+        "start": 26,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 967,
+        "pitch": 62,
+        "voice": 1,
+        "start": 27.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 968,
+        "pitch": 60,
+        "voice": 2,
+        "start": 28,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 969,
+        "pitch": 64,
+        "voice": 1,
+        "start": 28,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 970,
+        "pitch": 62,
+        "voice": 2,
+        "start": 29.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 971,
+        "pitch": 60,
+        "voice": 1,
+        "start": 30,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 972,
+        "pitch": 64,
+        "voice": 2,
+        "start": 30,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 973,
+        "pitch": 62,
+        "voice": 1,
+        "start": 31.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 974,
+        "pitch": 60,
+        "voice": 2,
+        "start": 32,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 975,
+        "pitch": 64,
+        "voice": 1,
+        "start": 32,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 976,
+        "pitch": 62,
+        "voice": 2,
+        "start": 33.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 977,
+        "pitch": 60,
+        "voice": 1,
+        "start": 34,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 978,
+        "pitch": 64,
+        "voice": 2,
+        "start": 34,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 979,
+        "pitch": 62,
+        "voice": 1,
+        "start": 35.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 980,
+        "pitch": 48,
+        "voice": 3,
+        "start": 36,
+        "dur": 8,
+        "syl": "so."
+      },
+      {
+        "id": 981,
+        "pitch": 60,
+        "voice": 2,
+        "start": 36,
+        "dur": 8,
+        "syl": "so."
+      },
+      {
+        "id": 982,
+        "pitch": 64,
+        "voice": 1,
+        "start": 36,
+        "dur": 8,
+        "syl": "so."
+      },
+      {
+        "id": 983,
+        "pitch": 67,
+        "voice": 0,
+        "start": 36,
+        "dur": 8,
+        "syl": "so."
+      },
+      {
+        "id": 984,
+        "pitch": 65,
+        "voice": 1,
+        "start": 44,
+        "dur": 1,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 985,
+        "pitch": 69,
+        "voice": 0,
+        "start": 44,
+        "dur": 1,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 986,
+        "pitch": 65,
+        "voice": 1,
+        "start": 45,
+        "dur": 1,
+        "syl": "le"
+      },
+      {
+        "id": 987,
+        "pitch": 69,
+        "voice": 0,
+        "start": 45,
+        "dur": 1,
+        "syl": "le"
+      },
+      {
+        "id": 988,
+        "pitch": 53,
+        "voice": 3,
+        "start": 46,
+        "dur": 1,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 989,
+        "pitch": 60,
+        "voice": 2,
+        "start": 46,
+        "dur": 1,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 990,
+        "pitch": 53,
+        "voice": 3,
+        "start": 47,
+        "dur": 1,
+        "syl": "le"
+      },
+      {
+        "id": 991,
+        "pitch": 60,
+        "voice": 2,
+        "start": 47,
+        "dur": 1,
+        "syl": "le"
+      },
+      {
+        "id": 992,
+        "pitch": 65,
+        "voice": 1,
+        "start": 48,
+        "dur": 1,
+        "syl": "be⁣"
+      },
+      {
+        "id": 993,
+        "pitch": 69,
+        "voice": 0,
+        "start": 48,
+        "dur": 1,
+        "syl": "be⁣"
+      },
+      {
+        "id": 994,
+        "pitch": 65,
+        "voice": 1,
+        "start": 49,
+        "dur": 1,
+        "syl": "ve"
+      },
+      {
+        "id": 995,
+        "pitch": 69,
+        "voice": 0,
+        "start": 49,
+        "dur": 1,
+        "syl": "ve"
+      },
+      {
+        "id": 996,
+        "pitch": 53,
+        "voice": 3,
+        "start": 50,
+        "dur": 1,
+        "syl": "be⁣"
+      },
+      {
+        "id": 997,
+        "pitch": 60,
+        "voice": 2,
+        "start": 50,
+        "dur": 1,
+        "syl": "be⁣"
+      },
+      {
+        "id": 998,
+        "pitch": 53,
+        "voice": 3,
+        "start": 51,
+        "dur": 1,
+        "syl": "ve"
+      },
+      {
+        "id": 999,
+        "pitch": 60,
+        "voice": 2,
+        "start": 51,
+        "dur": 1,
+        "syl": "ve"
+      },
+      {
+        "id": 1000,
+        "pitch": 65,
+        "voice": 1,
+        "start": 52,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1001,
+        "pitch": 69,
+        "voice": 0,
+        "start": 52,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1002,
+        "pitch": 65,
+        "voice": 1,
+        "start": 53,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1003,
+        "pitch": 69,
+        "voice": 0,
+        "start": 53,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1004,
+        "pitch": 53,
+        "voice": 3,
+        "start": 54,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1005,
+        "pitch": 60,
+        "voice": 2,
+        "start": 54,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1006,
+        "pitch": 53,
+        "voice": 3,
+        "start": 55,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1007,
+        "pitch": 60,
+        "voice": 2,
+        "start": 55,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1008,
+        "pitch": 65,
+        "voice": 1,
+        "start": 56,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1009,
+        "pitch": 69,
+        "voice": 0,
+        "start": 56,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1010,
+        "pitch": 65,
+        "voice": 1,
+        "start": 57,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1011,
+        "pitch": 69,
+        "voice": 0,
+        "start": 57,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1012,
+        "pitch": 53,
+        "voice": 3,
+        "start": 58,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1013,
+        "pitch": 60,
+        "voice": 2,
+        "start": 58,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1014,
+        "pitch": 53,
+        "voice": 3,
+        "start": 59,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1015,
+        "pitch": 60,
+        "voice": 2,
+        "start": 59,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1016,
+        "pitch": 53,
+        "voice": 3,
+        "start": 60,
+        "dur": 0.5,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1017,
+        "pitch": 60,
+        "voice": 2,
+        "start": 60,
+        "dur": 0.5,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1018,
+        "pitch": 65,
+        "voice": 1,
+        "start": 60,
+        "dur": 0.5,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1019,
+        "pitch": 69,
+        "voice": 0,
+        "start": 60,
+        "dur": 0.5,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1020,
+        "pitch": 53,
+        "voice": 3,
+        "start": 60.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1021,
+        "pitch": 60,
+        "voice": 2,
+        "start": 60.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1022,
+        "pitch": 65,
+        "voice": 1,
+        "start": 60.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1023,
+        "pitch": 69,
+        "voice": 0,
+        "start": 60.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1024,
+        "pitch": 53,
+        "voice": 3,
+        "start": 61,
+        "dur": 0.5,
+        "syl": "da⁣"
+      },
+      {
+        "id": 1025,
+        "pitch": 60,
+        "voice": 2,
+        "start": 61,
+        "dur": 0.5,
+        "syl": "da⁣"
+      },
+      {
+        "id": 1026,
+        "pitch": 65,
+        "voice": 1,
+        "start": 61,
+        "dur": 0.5,
+        "syl": "da⁣"
+      },
+      {
+        "id": 1027,
+        "pitch": 69,
+        "voice": 0,
+        "start": 61,
+        "dur": 0.5,
+        "syl": "da⁣"
+      },
+      {
+        "id": 1028,
+        "pitch": 53,
+        "voice": 3,
+        "start": 61.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1029,
+        "pitch": 60,
+        "voice": 2,
+        "start": 61.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1030,
+        "pitch": 65,
+        "voice": 1,
+        "start": 61.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1031,
+        "pitch": 69,
+        "voice": 0,
+        "start": 61.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1032,
+        "pitch": 53,
+        "voice": 3,
+        "start": 62,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1033,
+        "pitch": 60,
+        "voice": 2,
+        "start": 62,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1034,
+        "pitch": 65,
+        "voice": 1,
+        "start": 62,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1035,
+        "pitch": 69,
+        "voice": 0,
+        "start": 62,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1036,
+        "pitch": 53,
+        "voice": 3,
+        "start": 62.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1037,
+        "pitch": 60,
+        "voice": 2,
+        "start": 62.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1038,
+        "pitch": 65,
+        "voice": 1,
+        "start": 62.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1039,
+        "pitch": 69,
+        "voice": 0,
+        "start": 62.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1040,
+        "pitch": 53,
+        "voice": 3,
+        "start": 63,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1041,
+        "pitch": 60,
+        "voice": 2,
+        "start": 63,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1042,
+        "pitch": 65,
+        "voice": 1,
+        "start": 63,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1043,
+        "pitch": 69,
+        "voice": 0,
+        "start": 63,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1044,
+        "pitch": 53,
+        "voice": 3,
+        "start": 63.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1045,
+        "pitch": 60,
+        "voice": 2,
+        "start": 63.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1046,
+        "pitch": 65,
+        "voice": 1,
+        "start": 63.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1047,
+        "pitch": 69,
+        "voice": 0,
+        "start": 63.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1048,
+        "pitch": 53,
+        "voice": 3,
+        "start": 64,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1049,
+        "pitch": 60,
+        "voice": 2,
+        "start": 64,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1050,
+        "pitch": 65,
+        "voice": 1,
+        "start": 64,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1051,
+        "pitch": 69,
+        "voice": 0,
+        "start": 64,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1052,
+        "pitch": 53,
+        "voice": 3,
+        "start": 64.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1053,
+        "pitch": 60,
+        "voice": 2,
+        "start": 64.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1054,
+        "pitch": 65,
+        "voice": 1,
+        "start": 64.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1055,
+        "pitch": 69,
+        "voice": 0,
+        "start": 64.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1056,
+        "pitch": 53,
+        "voice": 3,
+        "start": 65,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1057,
+        "pitch": 60,
+        "voice": 2,
+        "start": 65,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1058,
+        "pitch": 65,
+        "voice": 1,
+        "start": 65,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1059,
+        "pitch": 69,
+        "voice": 0,
+        "start": 65,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1060,
+        "pitch": 53,
+        "voice": 3,
+        "start": 65.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1061,
+        "pitch": 60,
+        "voice": 2,
+        "start": 65.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1062,
+        "pitch": 65,
+        "voice": 1,
+        "start": 65.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1063,
+        "pitch": 69,
+        "voice": 0,
+        "start": 65.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1064,
+        "pitch": 48,
+        "voice": 3,
+        "start": 66,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1065,
+        "pitch": 60,
+        "voice": 2,
+        "start": 66,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1066,
+        "pitch": 64,
+        "voice": 1,
+        "start": 66,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1067,
+        "pitch": 67,
+        "voice": 0,
+        "start": 66,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1068,
+        "pitch": 48,
+        "voice": 3,
+        "start": 67,
+        "dur": 1,
+        "syl": "ta,"
+      },
+      {
+        "id": 1069,
+        "pitch": 60,
+        "voice": 2,
+        "start": 67,
+        "dur": 1,
+        "syl": "ta,"
+      },
+      {
+        "id": 1070,
+        "pitch": 64,
+        "voice": 1,
+        "start": 67,
+        "dur": 1,
+        "syl": "ta,"
+      },
+      {
+        "id": 1071,
+        "pitch": 67,
+        "voice": 0,
+        "start": 67,
+        "dur": 1,
+        "syl": "ta,"
+      },
+      {
+        "id": 1072,
+        "pitch": 53,
+        "voice": 3,
+        "start": 68,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1073,
+        "pitch": 60,
+        "voice": 2,
+        "start": 68,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1074,
+        "pitch": 65,
+        "voice": 1,
+        "start": 68,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1075,
+        "pitch": 69,
+        "voice": 0,
+        "start": 68,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1076,
+        "pitch": 55,
+        "voice": 3,
+        "start": 72,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1077,
+        "pitch": 59,
+        "voice": 2,
+        "start": 72,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1078,
+        "pitch": 62,
+        "voice": 1,
+        "start": 72,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1079,
+        "pitch": 67,
+        "voice": 0,
+        "start": 72,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1080,
+        "pitch": 50,
+        "voice": 3,
+        "start": 74,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1081,
+        "pitch": 57,
+        "voice": 2,
+        "start": 74,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1082,
+        "pitch": 62,
+        "voice": 1,
+        "start": 74,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1083,
+        "pitch": 65,
+        "voice": 0,
+        "start": 74,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1084,
+        "pitch": 59,
+        "voice": 2,
+        "start": 75.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1085,
+        "pitch": 48,
+        "voice": 3,
+        "start": 76,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1086,
+        "pitch": 55,
+        "voice": 1,
+        "start": 76,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1087,
+        "pitch": 60,
+        "voice": 2,
+        "start": 76,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1088,
+        "pitch": 64,
+        "voice": 0,
+        "start": 76,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1089,
+        "pitch": 43,
+        "voice": 3,
+        "start": 79,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1090,
+        "pitch": 59,
+        "voice": 2,
+        "start": 79,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1091,
+        "pitch": 62,
+        "voice": 1,
+        "start": 79,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1092,
+        "pitch": 67,
+        "voice": 0,
+        "start": 79,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1093,
+        "pitch": 43,
+        "voice": 3,
+        "start": 80,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1094,
+        "pitch": 59,
+        "voice": 2,
+        "start": 80,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1095,
+        "pitch": 62,
+        "voice": 1,
+        "start": 80,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1096,
+        "pitch": 67,
+        "voice": 0,
+        "start": 80,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1097,
+        "pitch": 43,
+        "voice": 3,
+        "start": 81,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1098,
+        "pitch": 59,
+        "voice": 2,
+        "start": 81,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1099,
+        "pitch": 62,
+        "voice": 1,
+        "start": 81,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1100,
+        "pitch": 67,
+        "voice": 0,
+        "start": 81,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1101,
+        "pitch": 43,
+        "voice": 3,
+        "start": 81.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1102,
+        "pitch": 59,
+        "voice": 2,
+        "start": 81.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1103,
+        "pitch": 62,
+        "voice": 1,
+        "start": 81.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1104,
+        "pitch": 67,
+        "voice": 0,
+        "start": 81.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1105,
+        "pitch": 50,
+        "voice": 3,
+        "start": 82,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1106,
+        "pitch": 57,
+        "voice": 2,
+        "start": 82,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1107,
+        "pitch": 62,
+        "voice": 1,
+        "start": 82,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1108,
+        "pitch": 66,
+        "voice": 0,
+        "start": 82,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1109,
+        "pitch": 50,
+        "voice": 3,
+        "start": 83,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1110,
+        "pitch": 57,
+        "voice": 2,
+        "start": 83,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1111,
+        "pitch": 62,
+        "voice": 1,
+        "start": 83,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1112,
+        "pitch": 66,
+        "voice": 0,
+        "start": 83,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1113,
+        "pitch": 43,
+        "voice": 3,
+        "start": 84,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1114,
+        "pitch": 55,
+        "voice": 2,
+        "start": 84,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1115,
+        "pitch": 62,
+        "voice": 1,
+        "start": 84,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1116,
+        "pitch": 67,
+        "voice": 0,
+        "start": 84,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1117,
+        "pitch": 43,
+        "voice": 3,
+        "start": 86,
+        "dur": 1,
+        "syl": "re"
+      },
+      {
+        "id": 1118,
+        "pitch": 55,
+        "voice": 2,
+        "start": 86,
+        "dur": 1,
+        "syl": "re"
+      },
+      {
+        "id": 1119,
+        "pitch": 62,
+        "voice": 1,
+        "start": 86,
+        "dur": 1,
+        "syl": "re"
+      },
+      {
+        "id": 1120,
+        "pitch": 67,
+        "voice": 0,
+        "start": 86,
+        "dur": 1,
+        "syl": "re"
+      },
+      {
+        "id": 1121,
+        "pitch": 43,
+        "voice": 3,
+        "start": 87,
+        "dur": 1,
+        "syl": "Che"
+      },
+      {
+        "id": 1122,
+        "pitch": 55,
+        "voice": 2,
+        "start": 87,
+        "dur": 1,
+        "syl": "Che"
+      },
+      {
+        "id": 1123,
+        "pitch": 62,
+        "voice": 1,
+        "start": 87,
+        "dur": 1,
+        "syl": "Che"
+      },
+      {
+        "id": 1124,
+        "pitch": 67,
+        "voice": 0,
+        "start": 87,
+        "dur": 1,
+        "syl": "Che"
+      },
+      {
+        "id": 1125,
+        "pitch": 48,
+        "voice": 3,
+        "start": 88,
+        "dur": 1,
+        "syl": "tie⁠⁣"
+      },
+      {
+        "id": 1126,
+        "pitch": 55,
+        "voice": 2,
+        "start": 88,
+        "dur": 1,
+        "syl": "tie⁠⁣"
+      },
+      {
+        "id": 1127,
+        "pitch": 64,
+        "voice": 1,
+        "start": 88,
+        "dur": 1,
+        "syl": "tie⁠⁣"
+      },
+      {
+        "id": 1128,
+        "pitch": 67,
+        "voice": 0,
+        "start": 88,
+        "dur": 1,
+        "syl": "tie⁠⁣"
+      },
+      {
+        "id": 1129,
+        "pitch": 48,
+        "voice": 3,
+        "start": 89,
+        "dur": 1,
+        "syl": "ne"
+      },
+      {
+        "id": 1130,
+        "pitch": 55,
+        "voice": 2,
+        "start": 89,
+        "dur": 1,
+        "syl": "ne"
+      },
+      {
+        "id": 1131,
+        "pitch": 64,
+        "voice": 1,
+        "start": 89,
+        "dur": 1,
+        "syl": "ne"
+      },
+      {
+        "id": 1132,
+        "pitch": 67,
+        "voice": 0,
+        "start": 89,
+        "dur": 1,
+        "syl": "ne"
+      },
+      {
+        "id": 1133,
+        "pitch": 48,
+        "voice": 3,
+        "start": 90,
+        "dur": 1,
+        "syl": "lon⁣"
+      },
+      {
+        "id": 1134,
+        "pitch": 60,
+        "voice": 2,
+        "start": 90,
+        "dur": 1,
+        "syl": "lon⁣"
+      },
+      {
+        "id": 1135,
+        "pitch": 64,
+        "voice": 1,
+        "start": 90,
+        "dur": 1,
+        "syl": "lon⁣"
+      },
+      {
+        "id": 1136,
+        "pitch": 67,
+        "voice": 0,
+        "start": 90,
+        "dur": 1,
+        "syl": "lon⁣"
+      },
+      {
+        "id": 1137,
+        "pitch": 48,
+        "voice": 3,
+        "start": 91,
+        "dur": 1,
+        "syl": "go"
+      },
+      {
+        "id": 1138,
+        "pitch": 60,
+        "voice": 2,
+        "start": 91,
+        "dur": 1,
+        "syl": "go"
+      },
+      {
+        "id": 1139,
+        "pitch": 64,
+        "voice": 1,
+        "start": 91,
+        "dur": 1,
+        "syl": "go"
+      },
+      {
+        "id": 1140,
+        "pitch": 67,
+        "voice": 0,
+        "start": 91,
+        "dur": 1,
+        "syl": "go"
+      },
+      {
+        "id": 1141,
+        "pitch": 48,
+        "voice": 3,
+        "start": 92,
+        "dur": 12,
+        "syl": "ve⁠r⁣"
+      },
+      {
+        "id": 1142,
+        "pitch": 60,
+        "voice": 2,
+        "start": 92,
+        "dur": 1.5,
+        "syl": "ve⁠r⁣"
+      },
+      {
+        "id": 1143,
+        "pitch": 64,
+        "voice": 1,
+        "start": 92,
+        "dur": 2,
+        "syl": "ve⁠r⁣"
+      },
+      {
+        "id": 1144,
+        "pitch": 67,
+        "voice": 0,
+        "start": 92,
+        "dur": 12,
+        "syl": "ve⁠r⁣"
+      },
+      {
+        "id": 1145,
+        "pitch": 62,
+        "voice": 2,
+        "start": 93.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1146,
+        "pitch": 60,
+        "voice": 1,
+        "start": 94,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1147,
+        "pitch": 64,
+        "voice": 2,
+        "start": 94,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1148,
+        "pitch": 62,
+        "voice": 1,
+        "start": 95.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1149,
+        "pitch": 60,
+        "voice": 2,
+        "start": 96,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1150,
+        "pitch": 64,
+        "voice": 1,
+        "start": 96,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1151,
+        "pitch": 62,
+        "voice": 2,
+        "start": 97.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1152,
+        "pitch": 60,
+        "voice": 1,
+        "start": 98,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1153,
+        "pitch": 64,
+        "voice": 2,
+        "start": 98,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1154,
+        "pitch": 62,
+        "voice": 1,
+        "start": 99.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1155,
+        "pitch": 60,
+        "voice": 2,
+        "start": 100,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1156,
+        "pitch": 64,
+        "voice": 1,
+        "start": 100,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1157,
+        "pitch": 62,
+        "voice": 2,
+        "start": 101.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1158,
+        "pitch": 60,
+        "voice": 1,
+        "start": 102,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1159,
+        "pitch": 64,
+        "voice": 2,
+        "start": 102,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1160,
+        "pitch": 62,
+        "voice": 1,
+        "start": 103.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1161,
+        "pitch": 48,
+        "voice": 3,
+        "start": 104,
+        "dur": 8,
+        "syl": "so."
+      },
+      {
+        "id": 1162,
+        "pitch": 60,
+        "voice": 2,
+        "start": 104,
+        "dur": 8,
+        "syl": "so."
+      },
+      {
+        "id": 1163,
+        "pitch": 64,
+        "voice": 1,
+        "start": 104,
+        "dur": 8,
+        "syl": "so."
+      },
+      {
+        "id": 1164,
+        "pitch": 67,
+        "voice": 0,
+        "start": 104,
+        "dur": 8,
+        "syl": "so."
+      },
+      {
+        "id": 1165,
+        "pitch": 65,
+        "voice": 1,
+        "start": 112,
+        "dur": 1,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1166,
+        "pitch": 69,
+        "voice": 0,
+        "start": 112,
+        "dur": 1,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1167,
+        "pitch": 65,
+        "voice": 1,
+        "start": 113,
+        "dur": 1,
+        "syl": "le"
+      },
+      {
+        "id": 1168,
+        "pitch": 69,
+        "voice": 0,
+        "start": 113,
+        "dur": 1,
+        "syl": "le"
+      },
+      {
+        "id": 1169,
+        "pitch": 53,
+        "voice": 3,
+        "start": 114,
+        "dur": 1,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1170,
+        "pitch": 60,
+        "voice": 2,
+        "start": 114,
+        "dur": 1,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1171,
+        "pitch": 53,
+        "voice": 3,
+        "start": 115,
+        "dur": 1,
+        "syl": "le"
+      },
+      {
+        "id": 1172,
+        "pitch": 60,
+        "voice": 2,
+        "start": 115,
+        "dur": 1,
+        "syl": "le"
+      },
+      {
+        "id": 1173,
+        "pitch": 65,
+        "voice": 1,
+        "start": 116,
+        "dur": 1,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1174,
+        "pitch": 69,
+        "voice": 0,
+        "start": 116,
+        "dur": 1,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1175,
+        "pitch": 65,
+        "voice": 1,
+        "start": 117,
+        "dur": 1,
+        "syl": "ve"
+      },
+      {
+        "id": 1176,
+        "pitch": 69,
+        "voice": 0,
+        "start": 117,
+        "dur": 1,
+        "syl": "ve"
+      },
+      {
+        "id": 1177,
+        "pitch": 53,
+        "voice": 3,
+        "start": 118,
+        "dur": 1,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1178,
+        "pitch": 60,
+        "voice": 2,
+        "start": 118,
+        "dur": 1,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1179,
+        "pitch": 53,
+        "voice": 3,
+        "start": 119,
+        "dur": 1,
+        "syl": "ve"
+      },
+      {
+        "id": 1180,
+        "pitch": 60,
+        "voice": 2,
+        "start": 119,
+        "dur": 1,
+        "syl": "ve"
+      },
+      {
+        "id": 1181,
+        "pitch": 65,
+        "voice": 1,
+        "start": 120,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1182,
+        "pitch": 69,
+        "voice": 0,
+        "start": 120,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1183,
+        "pitch": 65,
+        "voice": 1,
+        "start": 121,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1184,
+        "pitch": 69,
+        "voice": 0,
+        "start": 121,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1185,
+        "pitch": 53,
+        "voice": 3,
+        "start": 122,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1186,
+        "pitch": 60,
+        "voice": 2,
+        "start": 122,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1187,
+        "pitch": 53,
+        "voice": 3,
+        "start": 123,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1188,
+        "pitch": 60,
+        "voice": 2,
+        "start": 123,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1189,
+        "pitch": 65,
+        "voice": 1,
+        "start": 124,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1190,
+        "pitch": 69,
+        "voice": 0,
+        "start": 124,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1191,
+        "pitch": 65,
+        "voice": 1,
+        "start": 125,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1192,
+        "pitch": 69,
+        "voice": 0,
+        "start": 125,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1193,
+        "pitch": 53,
+        "voice": 3,
+        "start": 126,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1194,
+        "pitch": 60,
+        "voice": 2,
+        "start": 126,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1195,
+        "pitch": 53,
+        "voice": 3,
+        "start": 127,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1196,
+        "pitch": 60,
+        "voice": 2,
+        "start": 127,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1197,
+        "pitch": 53,
+        "voice": 3,
+        "start": 128,
+        "dur": 0.5,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1198,
+        "pitch": 60,
+        "voice": 2,
+        "start": 128,
+        "dur": 0.5,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1199,
+        "pitch": 65,
+        "voice": 1,
+        "start": 128,
+        "dur": 0.5,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1200,
+        "pitch": 69,
+        "voice": 0,
+        "start": 128,
+        "dur": 0.5,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1201,
+        "pitch": 53,
+        "voice": 3,
+        "start": 128.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1202,
+        "pitch": 60,
+        "voice": 2,
+        "start": 128.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1203,
+        "pitch": 65,
+        "voice": 1,
+        "start": 128.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1204,
+        "pitch": 69,
+        "voice": 0,
+        "start": 128.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1205,
+        "pitch": 53,
+        "voice": 3,
+        "start": 129,
+        "dur": 0.5,
+        "syl": "da⁣"
+      },
+      {
+        "id": 1206,
+        "pitch": 60,
+        "voice": 2,
+        "start": 129,
+        "dur": 0.5,
+        "syl": "da⁣"
+      },
+      {
+        "id": 1207,
+        "pitch": 65,
+        "voice": 1,
+        "start": 129,
+        "dur": 0.5,
+        "syl": "da⁣"
+      },
+      {
+        "id": 1208,
+        "pitch": 69,
+        "voice": 0,
+        "start": 129,
+        "dur": 0.5,
+        "syl": "da⁣"
+      },
+      {
+        "id": 1209,
+        "pitch": 53,
+        "voice": 3,
+        "start": 129.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1210,
+        "pitch": 60,
+        "voice": 2,
+        "start": 129.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1211,
+        "pitch": 65,
+        "voice": 1,
+        "start": 129.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1212,
+        "pitch": 69,
+        "voice": 0,
+        "start": 129.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1213,
+        "pitch": 53,
+        "voice": 3,
+        "start": 130,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1214,
+        "pitch": 60,
+        "voice": 2,
+        "start": 130,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1215,
+        "pitch": 65,
+        "voice": 1,
+        "start": 130,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1216,
+        "pitch": 69,
+        "voice": 0,
+        "start": 130,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1217,
+        "pitch": 53,
+        "voice": 3,
+        "start": 130.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1218,
+        "pitch": 60,
+        "voice": 2,
+        "start": 130.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1219,
+        "pitch": 65,
+        "voice": 1,
+        "start": 130.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1220,
+        "pitch": 69,
+        "voice": 0,
+        "start": 130.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1221,
+        "pitch": 53,
+        "voice": 3,
+        "start": 131,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1222,
+        "pitch": 60,
+        "voice": 2,
+        "start": 131,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1223,
+        "pitch": 65,
+        "voice": 1,
+        "start": 131,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1224,
+        "pitch": 69,
+        "voice": 0,
+        "start": 131,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1225,
+        "pitch": 53,
+        "voice": 3,
+        "start": 131.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1226,
+        "pitch": 60,
+        "voice": 2,
+        "start": 131.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1227,
+        "pitch": 65,
+        "voice": 1,
+        "start": 131.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1228,
+        "pitch": 69,
+        "voice": 0,
+        "start": 131.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1229,
+        "pitch": 53,
+        "voice": 3,
+        "start": 132,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1230,
+        "pitch": 60,
+        "voice": 2,
+        "start": 132,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1231,
+        "pitch": 65,
+        "voice": 1,
+        "start": 132,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1232,
+        "pitch": 69,
+        "voice": 0,
+        "start": 132,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1233,
+        "pitch": 53,
+        "voice": 3,
+        "start": 132.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1234,
+        "pitch": 60,
+        "voice": 2,
+        "start": 132.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1235,
+        "pitch": 65,
+        "voice": 1,
+        "start": 132.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1236,
+        "pitch": 69,
+        "voice": 0,
+        "start": 132.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1237,
+        "pitch": 53,
+        "voice": 3,
+        "start": 133,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1238,
+        "pitch": 60,
+        "voice": 2,
+        "start": 133,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1239,
+        "pitch": 65,
+        "voice": 1,
+        "start": 133,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1240,
+        "pitch": 69,
+        "voice": 0,
+        "start": 133,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1241,
+        "pitch": 53,
+        "voice": 3,
+        "start": 133.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1242,
+        "pitch": 60,
+        "voice": 2,
+        "start": 133.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1243,
+        "pitch": 65,
+        "voice": 1,
+        "start": 133.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1244,
+        "pitch": 69,
+        "voice": 0,
+        "start": 133.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1245,
+        "pitch": 48,
+        "voice": 3,
+        "start": 134,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1246,
+        "pitch": 60,
+        "voice": 2,
+        "start": 134,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1247,
+        "pitch": 64,
+        "voice": 1,
+        "start": 134,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1248,
+        "pitch": 67,
+        "voice": 0,
+        "start": 134,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1249,
+        "pitch": 48,
+        "voice": 3,
+        "start": 135,
+        "dur": 1,
+        "syl": "ta,"
+      },
+      {
+        "id": 1250,
+        "pitch": 60,
+        "voice": 2,
+        "start": 135,
+        "dur": 1,
+        "syl": "ta,"
+      },
+      {
+        "id": 1251,
+        "pitch": 64,
+        "voice": 1,
+        "start": 135,
+        "dur": 1,
+        "syl": "ta,"
+      },
+      {
+        "id": 1252,
+        "pitch": 67,
+        "voice": 0,
+        "start": 135,
+        "dur": 1,
+        "syl": "ta,"
+      },
+      {
+        "id": 1253,
+        "pitch": 53,
+        "voice": 3,
+        "start": 136,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1254,
+        "pitch": 60,
+        "voice": 2,
+        "start": 136,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1255,
+        "pitch": 65,
+        "voice": 1,
+        "start": 136,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1256,
+        "pitch": 69,
+        "voice": 0,
+        "start": 136,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1257,
+        "pitch": 55,
+        "voice": 3,
+        "start": 140,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1258,
+        "pitch": 59,
+        "voice": 2,
+        "start": 140,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1259,
+        "pitch": 62,
+        "voice": 1,
+        "start": 140,
+        "dur": 4,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1260,
+        "pitch": 67,
+        "voice": 0,
+        "start": 140,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1261,
+        "pitch": 50,
+        "voice": 3,
+        "start": 142,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1262,
+        "pitch": 57,
+        "voice": 2,
+        "start": 142,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1263,
+        "pitch": 65,
+        "voice": 0,
+        "start": 142,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1264,
+        "pitch": 59,
+        "voice": 2,
+        "start": 143.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1265,
+        "pitch": 48,
+        "voice": 3,
+        "start": 144,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1266,
+        "pitch": 55,
+        "voice": 1,
+        "start": 144,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1267,
+        "pitch": 60,
+        "voice": 2,
+        "start": 144,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1268,
+        "pitch": 64,
+        "voice": 0,
+        "start": 144,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1269,
+        "pitch": 43,
+        "voice": 3,
+        "start": 147,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1270,
+        "pitch": 59,
+        "voice": 2,
+        "start": 147,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1271,
+        "pitch": 62,
+        "voice": 1,
+        "start": 147,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1272,
+        "pitch": 67,
+        "voice": 0,
+        "start": 147,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1273,
+        "pitch": 43,
+        "voice": 3,
+        "start": 148,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1274,
+        "pitch": 59,
+        "voice": 2,
+        "start": 148,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1275,
+        "pitch": 62,
+        "voice": 1,
+        "start": 148,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1276,
+        "pitch": 67,
+        "voice": 0,
+        "start": 148,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1277,
+        "pitch": 43,
+        "voice": 3,
+        "start": 149,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1278,
+        "pitch": 59,
+        "voice": 2,
+        "start": 149,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1279,
+        "pitch": 62,
+        "voice": 1,
+        "start": 149,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1280,
+        "pitch": 67,
+        "voice": 0,
+        "start": 149,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1281,
+        "pitch": 43,
+        "voice": 3,
+        "start": 149.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1282,
+        "pitch": 59,
+        "voice": 2,
+        "start": 149.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1283,
+        "pitch": 62,
+        "voice": 1,
+        "start": 149.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1284,
+        "pitch": 67,
+        "voice": 0,
+        "start": 149.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1285,
+        "pitch": 50,
+        "voice": 3,
+        "start": 150,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1286,
+        "pitch": 57,
+        "voice": 2,
+        "start": 150,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1287,
+        "pitch": 62,
+        "voice": 1,
+        "start": 150,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1288,
+        "pitch": 66,
+        "voice": 0,
+        "start": 150,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1289,
+        "pitch": 50,
+        "voice": 3,
+        "start": 151,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1290,
+        "pitch": 57,
+        "voice": 2,
+        "start": 151,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1291,
+        "pitch": 62,
+        "voice": 1,
+        "start": 151,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1292,
+        "pitch": 66,
+        "voice": 0,
+        "start": 151,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1293,
+        "pitch": 43,
+        "voice": 3,
+        "start": 152,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1294,
+        "pitch": 55,
+        "voice": 2,
+        "start": 152,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1295,
+        "pitch": 62,
+        "voice": 1,
+        "start": 152,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1296,
+        "pitch": 67,
+        "voice": 0,
+        "start": 152,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1297,
+        "pitch": 43,
+        "voice": 3,
+        "start": 154,
+        "dur": 2,
+        "syl": "re."
+      },
+      {
+        "id": 1298,
+        "pitch": 55,
+        "voice": 2,
+        "start": 154,
+        "dur": 2,
+        "syl": "re."
+      },
+      {
+        "id": 1299,
+        "pitch": 62,
+        "voice": 1,
+        "start": 154,
+        "dur": 2,
+        "syl": "re."
+      },
+      {
+        "id": 1300,
+        "pitch": 67,
+        "voice": 0,
+        "start": 154,
+        "dur": 2,
+        "syl": "re."
+      },
+      {
+        "id": 1301,
+        "pitch": 48,
+        "voice": 3,
+        "start": 156,
+        "dur": 1,
+        "syl": "Ma"
+      },
+      {
+        "id": 1302,
+        "pitch": 55,
+        "voice": 2,
+        "start": 156,
+        "dur": 1,
+        "syl": "Ma"
+      },
+      {
+        "id": 1303,
+        "pitch": 64,
+        "voice": 1,
+        "start": 156,
+        "dur": 1,
+        "syl": "Ma"
+      },
+      {
+        "id": 1304,
+        "pitch": 67,
+        "voice": 0,
+        "start": 156,
+        "dur": 1,
+        "syl": "Ma"
+      },
+      {
+        "id": 1305,
+        "pitch": 48,
+        "voice": 3,
+        "start": 157,
+        "dur": 1,
+        "syl": "non"
+      },
+      {
+        "id": 1306,
+        "pitch": 55,
+        "voice": 2,
+        "start": 157,
+        "dur": 1,
+        "syl": "non"
+      },
+      {
+        "id": 1307,
+        "pitch": 64,
+        "voice": 1,
+        "start": 157,
+        "dur": 1,
+        "syl": "non"
+      },
+      {
+        "id": 1308,
+        "pitch": 67,
+        "voice": 0,
+        "start": 157,
+        "dur": 1,
+        "syl": "non"
+      },
+      {
+        "id": 1309,
+        "pitch": 48,
+        "voice": 3,
+        "start": 158,
+        "dur": 2,
+        "syl": "fa"
+      },
+      {
+        "id": 1310,
+        "pitch": 60,
+        "voice": 2,
+        "start": 158,
+        "dur": 2,
+        "syl": "fa"
+      },
+      {
+        "id": 1311,
+        "pitch": 64,
+        "voice": 1,
+        "start": 158,
+        "dur": 2,
+        "syl": "fa"
+      },
+      {
+        "id": 1312,
+        "pitch": 67,
+        "voice": 0,
+        "start": 158,
+        "dur": 2,
+        "syl": "fa"
+      },
+      {
+        "id": 1313,
+        "pitch": 48,
+        "voice": 3,
+        "start": 160,
+        "dur": 2,
+        "syl": "co⁣"
+      },
+      {
+        "id": 1314,
+        "pitch": 60,
+        "voice": 2,
+        "start": 160,
+        "dur": 1,
+        "syl": "co⁣"
+      },
+      {
+        "id": 1315,
+        "pitch": 64,
+        "voice": 1,
+        "start": 160,
+        "dur": 2,
+        "syl": "co⁣"
+      },
+      {
+        "id": 1316,
+        "pitch": 67,
+        "voice": 0,
+        "start": 160,
+        "dur": 2,
+        "syl": "co⁣"
+      },
+      {
+        "id": 1317,
+        "pitch": 60,
+        "voice": 2,
+        "start": 161,
+        "dur": 1,
+        "syl": "mo"
+      },
+      {
+        "id": 1318,
+        "pitch": 48,
+        "voice": 3,
+        "start": 162,
+        "dur": 1,
+        "syl": "mo"
+      },
+      {
+        "id": 1319,
+        "pitch": 60,
+        "voice": 2,
+        "start": 162,
+        "dur": 2,
+        "syl": "gli"
+      },
+      {
+        "id": 1320,
+        "pitch": 64,
+        "voice": 0,
+        "start": 162,
+        "dur": 1,
+        "syl": "mo"
+      },
+      {
+        "id": 1321,
+        "pitch": 67,
+        "voice": 1,
+        "start": 162,
+        "dur": 1,
+        "syl": "mo"
+      },
+      {
+        "id": 1322,
+        "pitch": 48,
+        "voice": 3,
+        "start": 163,
+        "dur": 1,
+        "syl": "gli"
+      },
+      {
+        "id": 1323,
+        "pitch": 64,
+        "voice": 0,
+        "start": 163,
+        "dur": 1,
+        "syl": "gli"
+      },
+      {
+        "id": 1324,
+        "pitch": 67,
+        "voice": 1,
+        "start": 163,
+        "dur": 1,
+        "syl": "gli"
+      },
+      {
+        "id": 1325,
+        "pitch": 50,
+        "voice": 3,
+        "start": 164,
+        "dur": 1,
+        "syl": "al⁣"
+      },
+      {
+        "id": 1326,
+        "pitch": 57,
+        "voice": 2,
+        "start": 164,
+        "dur": 1,
+        "syl": "al⁣"
+      },
+      {
+        "id": 1327,
+        "pitch": 62,
+        "voice": 1,
+        "start": 164,
+        "dur": 1,
+        "syl": "al⁣"
+      },
+      {
+        "id": 1328,
+        "pitch": 66,
+        "voice": 0,
+        "start": 164,
+        "dur": 1,
+        "syl": "al⁣"
+      },
+      {
+        "id": 1329,
+        "pitch": 50,
+        "voice": 3,
+        "start": 165,
+        "dur": 1,
+        "syl": "tri‿o⁣"
+      },
+      {
+        "id": 1330,
+        "pitch": 57,
+        "voice": 2,
+        "start": 165,
+        "dur": 1,
+        "syl": "tri‿o⁣"
+      },
+      {
+        "id": 1331,
+        "pitch": 62,
+        "voice": 1,
+        "start": 165,
+        "dur": 1,
+        "syl": "tri‿o⁣"
+      },
+      {
+        "id": 1332,
+        "pitch": 66,
+        "voice": 0,
+        "start": 165,
+        "dur": 1,
+        "syl": "tri‿o⁣"
+      },
+      {
+        "id": 1333,
+        "pitch": 43,
+        "voice": 3,
+        "start": 166,
+        "dur": 2,
+        "syl": "ce⁠l⁣"
+      },
+      {
+        "id": 1334,
+        "pitch": 55,
+        "voice": 2,
+        "start": 166,
+        "dur": 2,
+        "syl": "ce⁠l⁣"
+      },
+      {
+        "id": 1335,
+        "pitch": 62,
+        "voice": 1,
+        "start": 166,
+        "dur": 2,
+        "syl": "ce⁠l⁣"
+      },
+      {
+        "id": 1336,
+        "pitch": 67,
+        "voice": 0,
+        "start": 166,
+        "dur": 2,
+        "syl": "ce⁠l⁣"
+      },
+      {
+        "id": 1337,
+        "pitch": 43,
+        "voice": 3,
+        "start": 168,
+        "dur": 2,
+        "syl": "li"
+      },
+      {
+        "id": 1338,
+        "pitch": 55,
+        "voice": 2,
+        "start": 168,
+        "dur": 2,
+        "syl": "li"
+      },
+      {
+        "id": 1339,
+        "pitch": 62,
+        "voice": 1,
+        "start": 168,
+        "dur": 2,
+        "syl": "li"
+      },
+      {
+        "id": 1340,
+        "pitch": 67,
+        "voice": 0,
+        "start": 168,
+        "dur": 2,
+        "syl": "li"
+      },
+      {
+        "id": 1341,
+        "pitch": 53,
+        "voice": 3,
+        "start": 170,
+        "dur": 1,
+        "syl": "Co⁣"
+      },
+      {
+        "id": 1342,
+        "pitch": 60,
+        "voice": 2,
+        "start": 170,
+        "dur": 1,
+        "syl": "Co⁣"
+      },
+      {
+        "id": 1343,
+        "pitch": 65,
+        "voice": 1,
+        "start": 170,
+        "dur": 1,
+        "syl": "Co⁣"
+      },
+      {
+        "id": 1344,
+        "pitch": 69,
+        "voice": 0,
+        "start": 170,
+        "dur": 1,
+        "syl": "Co⁣"
+      },
+      {
+        "id": 1345,
+        "pitch": 53,
+        "voice": 3,
+        "start": 171,
+        "dur": 1,
+        "syl": "me"
+      },
+      {
+        "id": 1346,
+        "pitch": 60,
+        "voice": 2,
+        "start": 171,
+        "dur": 1,
+        "syl": "me"
+      },
+      {
+        "id": 1347,
+        "pitch": 65,
+        "voice": 1,
+        "start": 171,
+        "dur": 1,
+        "syl": "me"
+      },
+      {
+        "id": 1348,
+        "pitch": 69,
+        "voice": 0,
+        "start": 171,
+        "dur": 1,
+        "syl": "me"
+      },
+      {
+        "id": 1349,
+        "pitch": 53,
+        "voice": 3,
+        "start": 172,
+        "dur": 1.5,
+        "syl": "li"
+      },
+      {
+        "id": 1350,
+        "pitch": 60,
+        "voice": 2,
+        "start": 172,
+        "dur": 2,
+        "syl": "li"
+      },
+      {
+        "id": 1351,
+        "pitch": 65,
+        "voice": 1,
+        "start": 172,
+        "dur": 2,
+        "syl": "li"
+      },
+      {
+        "id": 1352,
+        "pitch": 69,
+        "voice": 0,
+        "start": 172,
+        "dur": 2,
+        "syl": "li"
+      },
+      {
+        "id": 1353,
+        "pitch": 52,
+        "voice": 3,
+        "start": 173.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1354,
+        "pitch": 53,
+        "voice": 3,
+        "start": 174,
+        "dur": 1,
+        "syl": "han"
+      },
+      {
+        "id": 1355,
+        "pitch": 60,
+        "voice": 2,
+        "start": 174,
+        "dur": 1,
+        "syl": "han"
+      },
+      {
+        "id": 1356,
+        "pitch": 65,
+        "voice": 1,
+        "start": 174,
+        "dur": 1,
+        "syl": "han"
+      },
+      {
+        "id": 1357,
+        "pitch": 69,
+        "voice": 0,
+        "start": 174,
+        "dur": 1,
+        "syl": "han"
+      },
+      {
+        "id": 1358,
+        "pitch": 55,
+        "voice": 3,
+        "start": 175,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1359,
+        "pitch": 59,
+        "voice": 2,
+        "start": 175,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1360,
+        "pitch": 62,
+        "voice": 1,
+        "start": 175,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1361,
+        "pitch": 67,
+        "voice": 0,
+        "start": 175,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1362,
+        "pitch": 50,
+        "voice": 3,
+        "start": 176,
+        "dur": 1,
+        "syl": "ta⁣"
+      },
+      {
+        "id": 1363,
+        "pitch": 57,
+        "voice": 2,
+        "start": 176,
+        "dur": 1,
+        "syl": "ta⁣"
+      },
+      {
+        "id": 1364,
+        "pitch": 62,
+        "voice": 1,
+        "start": 176,
+        "dur": 1,
+        "syl": "ta⁣"
+      },
+      {
+        "id": 1365,
+        "pitch": 67,
+        "voice": 0,
+        "start": 176,
+        "dur": 1,
+        "syl": "ta⁣"
+      },
+      {
+        "id": 1366,
+        "pitch": 50,
+        "voice": 3,
+        "start": 177,
+        "dur": 1,
+        "syl": "to‿un"
+      },
+      {
+        "id": 1367,
+        "pitch": 57,
+        "voice": 2,
+        "start": 177,
+        "dur": 1,
+        "syl": "to‿un"
+      },
+      {
+        "id": 1368,
+        "pitch": 62,
+        "voice": 1,
+        "start": 177,
+        "dur": 1,
+        "syl": "to‿un"
+      },
+      {
+        "id": 1369,
+        "pitch": 66,
+        "voice": 0,
+        "start": 177,
+        "dur": 1,
+        "syl": "to‿un"
+      },
+      {
+        "id": 1370,
+        "pitch": 43,
+        "voice": 3,
+        "start": 178,
+        "dur": 2,
+        "syl": "po⁠⁣"
+      },
+      {
+        "id": 1371,
+        "pitch": 55,
+        "voice": 2,
+        "start": 178,
+        "dur": 2,
+        "syl": "po⁠⁣"
+      },
+      {
+        "id": 1372,
+        "pitch": 62,
+        "voice": 1,
+        "start": 178,
+        "dur": 2,
+        "syl": "po⁠⁣"
+      },
+      {
+        "id": 1373,
+        "pitch": 67,
+        "voice": 0,
+        "start": 178,
+        "dur": 2,
+        "syl": "po⁠⁣"
+      },
+      {
+        "id": 1374,
+        "pitch": 43,
+        "voice": 3,
+        "start": 180,
+        "dur": 2,
+        "syl": "co,"
+      },
+      {
+        "id": 1375,
+        "pitch": 55,
+        "voice": 2,
+        "start": 180,
+        "dur": 2,
+        "syl": "co,"
+      },
+      {
+        "id": 1376,
+        "pitch": 62,
+        "voice": 1,
+        "start": 180,
+        "dur": 2,
+        "syl": "co,"
+      },
+      {
+        "id": 1377,
+        "pitch": 67,
+        "voice": 0,
+        "start": 180,
+        "dur": 2,
+        "syl": "co,"
+      },
+      {
+        "id": 1378,
+        "pitch": 48,
+        "voice": 3,
+        "start": 182,
+        "dur": 1,
+        "syl": "Van"
+      },
+      {
+        "id": 1379,
+        "pitch": 55,
+        "voice": 2,
+        "start": 182,
+        "dur": 1,
+        "syl": "Van"
+      },
+      {
+        "id": 1380,
+        "pitch": 64,
+        "voice": 1,
+        "start": 182,
+        "dur": 1,
+        "syl": "Van"
+      },
+      {
+        "id": 1381,
+        "pitch": 67,
+        "voice": 0,
+        "start": 182,
+        "dur": 1,
+        "syl": "Van"
+      },
+      {
+        "id": 1382,
+        "pitch": 48,
+        "voice": 3,
+        "start": 183,
+        "dur": 1,
+        "syl": "de⁠"
+      },
+      {
+        "id": 1383,
+        "pitch": 55,
+        "voice": 2,
+        "start": 183,
+        "dur": 1,
+        "syl": "de⁠"
+      },
+      {
+        "id": 1384,
+        "pitch": 64,
+        "voice": 1,
+        "start": 183,
+        "dur": 1,
+        "syl": "de⁠"
+      },
+      {
+        "id": 1385,
+        "pitch": 67,
+        "voice": 0,
+        "start": 183,
+        "dur": 1,
+        "syl": "de⁠"
+      },
+      {
+        "id": 1386,
+        "pitch": 48,
+        "voice": 3,
+        "start": 184,
+        "dur": 2,
+        "syl": "fat⁣"
+      },
+      {
+        "id": 1387,
+        "pitch": 60,
+        "voice": 2,
+        "start": 184,
+        "dur": 2,
+        "syl": "fat⁣"
+      },
+      {
+        "id": 1388,
+        "pitch": 64,
+        "voice": 1,
+        "start": 184,
+        "dur": 2,
+        "syl": "fat⁣"
+      },
+      {
+        "id": 1389,
+        "pitch": 67,
+        "voice": 0,
+        "start": 184,
+        "dur": 2,
+        "syl": "fat⁣"
+      },
+      {
+        "id": 1390,
+        "pitch": 48,
+        "voice": 3,
+        "start": 186,
+        "dur": 2,
+        "syl": "to"
+      },
+      {
+        "id": 1391,
+        "pitch": 60,
+        "voice": 2,
+        "start": 186,
+        "dur": 1,
+        "syl": "to"
+      },
+      {
+        "id": 1392,
+        "pitch": 64,
+        "voice": 1,
+        "start": 186,
+        "dur": 2,
+        "syl": "to"
+      },
+      {
+        "id": 1393,
+        "pitch": 67,
+        "voice": 0,
+        "start": 186,
+        "dur": 2,
+        "syl": "to"
+      },
+      {
+        "id": 1394,
+        "pitch": 60,
+        "voice": 2,
+        "start": 187,
+        "dur": 1,
+        "syl": "~"
+      },
+      {
+        "id": 1395,
+        "pitch": 48,
+        "voice": 3,
+        "start": 188,
+        "dur": 1,
+        "syl": "~"
+      },
+      {
+        "id": 1396,
+        "pitch": 60,
+        "voice": 2,
+        "start": 188,
+        "dur": 2,
+        "syl": "in"
+      },
+      {
+        "id": 1397,
+        "pitch": 64,
+        "voice": 0,
+        "start": 188,
+        "dur": 1,
+        "syl": "~"
+      },
+      {
+        "id": 1398,
+        "pitch": 67,
+        "voice": 1,
+        "start": 188,
+        "dur": 1,
+        "syl": "~"
+      },
+      {
+        "id": 1399,
+        "pitch": 48,
+        "voice": 3,
+        "start": 189,
+        "dur": 1,
+        "syl": "in"
+      },
+      {
+        "id": 1400,
+        "pitch": 64,
+        "voice": 0,
+        "start": 189,
+        "dur": 1,
+        "syl": "in"
+      },
+      {
+        "id": 1401,
+        "pitch": 67,
+        "voice": 1,
+        "start": 189,
+        "dur": 1,
+        "syl": "in"
+      },
+      {
+        "id": 1402,
+        "pitch": 50,
+        "voice": 3,
+        "start": 190,
+        "dur": 1,
+        "syl": "al⁣"
+      },
+      {
+        "id": 1403,
+        "pitch": 57,
+        "voice": 2,
+        "start": 190,
+        "dur": 1,
+        "syl": "al⁣"
+      },
+      {
+        "id": 1404,
+        "pitch": 62,
+        "voice": 1,
+        "start": 190,
+        "dur": 1,
+        "syl": "al⁣"
+      },
+      {
+        "id": 1405,
+        "pitch": 66,
+        "voice": 0,
+        "start": 190,
+        "dur": 1,
+        "syl": "al⁣"
+      },
+      {
+        "id": 1406,
+        "pitch": 50,
+        "voice": 3,
+        "start": 191,
+        "dur": 1,
+        "syl": "tro"
+      },
+      {
+        "id": 1407,
+        "pitch": 57,
+        "voice": 2,
+        "start": 191,
+        "dur": 1,
+        "syl": "tro"
+      },
+      {
+        "id": 1408,
+        "pitch": 62,
+        "voice": 1,
+        "start": 191,
+        "dur": 1,
+        "syl": "tro"
+      },
+      {
+        "id": 1409,
+        "pitch": 66,
+        "voice": 0,
+        "start": 191,
+        "dur": 1,
+        "syl": "tro"
+      },
+      {
+        "id": 1410,
+        "pitch": 43,
+        "voice": 3,
+        "start": 192,
+        "dur": 2,
+        "syl": "lo⁣"
+      },
+      {
+        "id": 1411,
+        "pitch": 55,
+        "voice": 2,
+        "start": 192,
+        "dur": 2,
+        "syl": "lo⁣"
+      },
+      {
+        "id": 1412,
+        "pitch": 62,
+        "voice": 1,
+        "start": 192,
+        "dur": 2,
+        "syl": "lo⁣"
+      },
+      {
+        "id": 1413,
+        "pitch": 67,
+        "voice": 0,
+        "start": 192,
+        "dur": 2,
+        "syl": "lo⁣"
+      },
+      {
+        "id": 1414,
+        "pitch": 43,
+        "voice": 3,
+        "start": 194,
+        "dur": 2,
+        "syl": "co"
+      },
+      {
+        "id": 1415,
+        "pitch": 55,
+        "voice": 2,
+        "start": 194,
+        "dur": 2,
+        "syl": "co"
+      },
+      {
+        "id": 1416,
+        "pitch": 62,
+        "voice": 1,
+        "start": 194,
+        "dur": 2,
+        "syl": "co"
+      },
+      {
+        "id": 1417,
+        "pitch": 67,
+        "voice": 0,
+        "start": 194,
+        "dur": 2,
+        "syl": "co,"
+      },
+      {
+        "id": 1418,
+        "pitch": 53,
+        "voice": 3,
+        "start": 196,
+        "dur": 1,
+        "syl": "Se⁠m⁣"
+      },
+      {
+        "id": 1419,
+        "pitch": 60,
+        "voice": 2,
+        "start": 196,
+        "dur": 1,
+        "syl": "Se⁠m⁣"
+      },
+      {
+        "id": 1420,
+        "pitch": 65,
+        "voice": 1,
+        "start": 196,
+        "dur": 1,
+        "syl": "Se⁠m⁣"
+      },
+      {
+        "id": 1421,
+        "pitch": 69,
+        "voice": 0,
+        "start": 196,
+        "dur": 1,
+        "syl": "Se⁠m⁣"
+      },
+      {
+        "id": 1422,
+        "pitch": 53,
+        "voice": 3,
+        "start": 197,
+        "dur": 1,
+        "syl": "pre"
+      },
+      {
+        "id": 1423,
+        "pitch": 60,
+        "voice": 2,
+        "start": 197,
+        "dur": 1,
+        "syl": "pre"
+      },
+      {
+        "id": 1424,
+        "pitch": 65,
+        "voice": 1,
+        "start": 197,
+        "dur": 1,
+        "syl": "pre"
+      },
+      {
+        "id": 1425,
+        "pitch": 69,
+        "voice": 0,
+        "start": 197,
+        "dur": 1,
+        "syl": "pre"
+      },
+      {
+        "id": 1426,
+        "pitch": 53,
+        "voice": 3,
+        "start": 198,
+        "dur": 1.5,
+        "syl": "el"
+      },
+      {
+        "id": 1427,
+        "pitch": 60,
+        "voice": 2,
+        "start": 198,
+        "dur": 2,
+        "syl": "el"
+      },
+      {
+        "id": 1428,
+        "pitch": 65,
+        "voice": 1,
+        "start": 198,
+        "dur": 2,
+        "syl": "el"
+      },
+      {
+        "id": 1429,
+        "pitch": 69,
+        "voice": 0,
+        "start": 198,
+        "dur": 2,
+        "syl": "el"
+      },
+      {
+        "id": 1430,
+        "pitch": 52,
+        "voice": 3,
+        "start": 199.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1431,
+        "pitch": 53,
+        "voice": 3,
+        "start": 200,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1432,
+        "pitch": 60,
+        "voice": 2,
+        "start": 200,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1433,
+        "pitch": 65,
+        "voice": 1,
+        "start": 200,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1434,
+        "pitch": 69,
+        "voice": 0,
+        "start": 200,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1435,
+        "pitch": 55,
+        "voice": 3,
+        "start": 201,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1436,
+        "pitch": 59,
+        "voice": 2,
+        "start": 201,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1437,
+        "pitch": 62,
+        "voice": 1,
+        "start": 201,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1438,
+        "pitch": 67,
+        "voice": 0,
+        "start": 201,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1439,
+        "pitch": 50,
+        "voice": 3,
+        "start": 202,
+        "dur": 1,
+        "syl": "sta"
+      },
+      {
+        "id": 1440,
+        "pitch": 57,
+        "voice": 2,
+        "start": 202,
+        "dur": 1,
+        "syl": "sta"
+      },
+      {
+        "id": 1441,
+        "pitch": 62,
+        "voice": 1,
+        "start": 202,
+        "dur": 1,
+        "syl": "sta"
+      },
+      {
+        "id": 1442,
+        "pitch": 67,
+        "voice": 0,
+        "start": 202,
+        "dur": 1,
+        "syl": "sta"
+      },
+      {
+        "id": 1443,
+        "pitch": 50,
+        "voice": 3,
+        "start": 203,
+        "dur": 1,
+        "syl": "pur"
+      },
+      {
+        "id": 1444,
+        "pitch": 57,
+        "voice": 2,
+        "start": 203,
+        "dur": 1,
+        "syl": "pur"
+      },
+      {
+        "id": 1445,
+        "pitch": 62,
+        "voice": 1,
+        "start": 203,
+        "dur": 1,
+        "syl": "pur"
+      },
+      {
+        "id": 1446,
+        "pitch": 66,
+        "voice": 0,
+        "start": 203,
+        "dur": 1,
+        "syl": "pur"
+      },
+      {
+        "id": 1447,
+        "pitch": 43,
+        "voice": 3,
+        "start": 204,
+        "dur": 2,
+        "syl": "sal⁣"
+      },
+      {
+        "id": 1448,
+        "pitch": 55,
+        "voice": 2,
+        "start": 204,
+        "dur": 2,
+        "syl": "sal⁣"
+      },
+      {
+        "id": 1449,
+        "pitch": 62,
+        "voice": 1,
+        "start": 204,
+        "dur": 2,
+        "syl": "sal⁣"
+      },
+      {
+        "id": 1450,
+        "pitch": 67,
+        "voice": 0,
+        "start": 204,
+        "dur": 2,
+        "syl": "sal⁣"
+      },
+      {
+        "id": 1451,
+        "pitch": 43,
+        "voice": 3,
+        "start": 206,
+        "dur": 2,
+        "syl": "do,"
+      },
+      {
+        "id": 1452,
+        "pitch": 55,
+        "voice": 2,
+        "start": 206,
+        "dur": 2,
+        "syl": "do,"
+      },
+      {
+        "id": 1453,
+        "pitch": 62,
+        "voice": 1,
+        "start": 206,
+        "dur": 2,
+        "syl": "do,"
+      },
+      {
+        "id": 1454,
+        "pitch": 67,
+        "voice": 0,
+        "start": 206,
+        "dur": 2,
+        "syl": "do,"
+      },
+      {
+        "id": 1455,
+        "pitch": 43,
+        "voice": 3,
+        "start": 208,
+        "dur": 2,
+        "syl": "Quan⁣"
+      },
+      {
+        "id": 1456,
+        "pitch": 55,
+        "voice": 2,
+        "start": 208,
+        "dur": 2,
+        "syl": "Quan⁣"
+      },
+      {
+        "id": 1457,
+        "pitch": 62,
+        "voice": 1,
+        "start": 208,
+        "dur": 2,
+        "syl": "Quan⁣"
+      },
+      {
+        "id": 1458,
+        "pitch": 67,
+        "voice": 0,
+        "start": 208,
+        "dur": 2,
+        "syl": "Quan⁣"
+      },
+      {
+        "id": 1459,
+        "pitch": 50,
+        "voice": 3,
+        "start": 210,
+        "dur": 2,
+        "syl": "do"
+      },
+      {
+        "id": 1460,
+        "pitch": 57,
+        "voice": 2,
+        "start": 210,
+        "dur": 2,
+        "syl": "do"
+      },
+      {
+        "id": 1461,
+        "pitch": 62,
+        "voice": 1,
+        "start": 210,
+        "dur": 2,
+        "syl": "do"
+      },
+      {
+        "id": 1462,
+        "pitch": 66,
+        "voice": 0,
+        "start": 210,
+        "dur": 2,
+        "syl": "do"
+      },
+      {
+        "id": 1463,
+        "pitch": 43,
+        "voice": 3,
+        "start": 212,
+        "dur": 2,
+        "syl": "la"
+      },
+      {
+        "id": 1464,
+        "pitch": 59,
+        "voice": 2,
+        "start": 212,
+        "dur": 2,
+        "syl": "la"
+      },
+      {
+        "id": 1465,
+        "pitch": 62,
+        "voice": 1,
+        "start": 212,
+        "dur": 2,
+        "syl": "la"
+      },
+      {
+        "id": 1466,
+        "pitch": 67,
+        "voice": 0,
+        "start": 212,
+        "dur": 2,
+        "syl": "la"
+      },
+      {
+        "id": 1467,
+        "pitch": 48,
+        "voice": 3,
+        "start": 214,
+        "dur": 2,
+        "syl": "ma⁣"
+      },
+      {
+        "id": 1468,
+        "pitch": 55,
+        "voice": 1,
+        "start": 214,
+        "dur": 2,
+        "syl": "ma⁣"
+      },
+      {
+        "id": 1469,
+        "pitch": 60,
+        "voice": 2,
+        "start": 214,
+        "dur": 2,
+        "syl": "ma⁣"
+      },
+      {
+        "id": 1470,
+        "pitch": 64,
+        "voice": 0,
+        "start": 214,
+        "dur": 2,
+        "syl": "ma⁣"
+      },
+      {
+        "id": 1471,
+        "pitch": 50,
+        "voice": 3,
+        "start": 216,
+        "dur": 2,
+        "syl": "gior"
+      },
+      {
+        "id": 1472,
+        "pitch": 57,
+        "voice": 2,
+        "start": 216,
+        "dur": 1,
+        "syl": "gior"
+      },
+      {
+        "id": 1473,
+        "pitch": 65,
+        "voice": 0,
+        "start": 216,
+        "dur": 2,
+        "syl": "gior"
+      },
+      {
+        "id": 1474,
+        "pitch": 57,
+        "voice": 1,
+        "start": 217,
+        "dur": 1,
+        "syl": "gior"
+      },
+      {
+        "id": 1475,
+        "pitch": 62,
+        "voice": 2,
+        "start": 217,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1476,
+        "pitch": 45,
+        "voice": 3,
+        "start": 218,
+        "dur": 2,
+        "syl": "el"
+      },
+      {
+        "id": 1477,
+        "pitch": 57,
+        "voice": 1,
+        "start": 218,
+        "dur": 2,
+        "syl": "el"
+      },
+      {
+        "id": 1478,
+        "pitch": 64,
+        "voice": 0,
+        "start": 218,
+        "dur": 2,
+        "syl": "el"
+      },
+      {
+        "id": 1479,
+        "pitch": 61,
+        "voice": 2,
+        "start": 219,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1480,
+        "pitch": 50,
+        "voice": 3,
+        "start": 220,
+        "dur": 1,
+        "syl": "cal⁣"
+      },
+      {
+        "id": 1481,
+        "pitch": 57,
+        "voice": 1,
+        "start": 220,
+        "dur": 1,
+        "syl": "cal⁣"
+      },
+      {
+        "id": 1482,
+        "pitch": 62,
+        "voice": 0,
+        "start": 220,
+        "dur": 1,
+        "syl": "cal⁣"
+      },
+      {
+        "id": 1483,
+        "pitch": 62,
+        "voice": 2,
+        "start": 220,
+        "dur": 1,
+        "syl": "cal⁣"
+      },
+      {
+        "id": 1484,
+        "pitch": 50,
+        "voice": 3,
+        "start": 221,
+        "dur": 1,
+        "syl": "do"
+      },
+      {
+        "id": 1485,
+        "pitch": 57,
+        "voice": 1,
+        "start": 221,
+        "dur": 1,
+        "syl": "do"
+      },
+      {
+        "id": 1486,
+        "pitch": 62,
+        "voice": 0,
+        "start": 221,
+        "dur": 1,
+        "syl": "do"
+      },
+      {
+        "id": 1487,
+        "pitch": 62,
+        "voice": 2,
+        "start": 221,
+        "dur": 1,
+        "syl": "do"
+      },
+      {
+        "id": 1488,
+        "pitch": 45,
+        "voice": 3,
+        "start": 223,
+        "dur": 1,
+        "syl": "al⁣"
+      },
+      {
+        "id": 1489,
+        "pitch": 57,
+        "voice": 1,
+        "start": 223,
+        "dur": 1,
+        "syl": "al⁣"
+      },
+      {
+        "id": 1490,
+        "pitch": 61,
+        "voice": 2,
+        "start": 223,
+        "dur": 1,
+        "syl": "al⁣"
+      },
+      {
+        "id": 1491,
+        "pitch": 64,
+        "voice": 0,
+        "start": 223,
+        "dur": 1,
+        "syl": "al⁣"
+      },
+      {
+        "id": 1492,
+        "pitch": 50,
+        "voice": 3,
+        "start": 224,
+        "dur": 2,
+        "syl": "hor"
+      },
+      {
+        "id": 1493,
+        "pitch": 57,
+        "voice": 1,
+        "start": 224,
+        "dur": 2,
+        "syl": "hor"
+      },
+      {
+        "id": 1494,
+        "pitch": 62,
+        "voice": 2,
+        "start": 224,
+        "dur": 2,
+        "syl": "hor"
+      },
+      {
+        "id": 1495,
+        "pitch": 65,
+        "voice": 0,
+        "start": 224,
+        "dur": 2,
+        "syl": "hor"
+      },
+      {
+        "id": 1496,
+        "pitch": 45,
+        "voice": 3,
+        "start": 226,
+        "dur": 2,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1497,
+        "pitch": 57,
+        "voice": 1,
+        "start": 226,
+        "dur": 2,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1498,
+        "pitch": 61,
+        "voice": 2,
+        "start": 226,
+        "dur": 2,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1499,
+        "pitch": 64,
+        "voice": 0,
+        "start": 226,
+        "dur": 2,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1500,
+        "pitch": 50,
+        "voice": 3,
+        "start": 228,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1501,
+        "pitch": 57,
+        "voice": 1,
+        "start": 228,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1502,
+        "pitch": 62,
+        "voice": 0,
+        "start": 228,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1503,
+        "pitch": 62,
+        "voice": 2,
+        "start": 228,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1504,
+        "pitch": 50,
+        "voice": 3,
+        "start": 229,
+        "dur": 1,
+        "syl": "sol"
+      },
+      {
+        "id": 1505,
+        "pitch": 57,
+        "voice": 1,
+        "start": 229,
+        "dur": 1,
+        "syl": "sol"
+      },
+      {
+        "id": 1506,
+        "pitch": 62,
+        "voice": 0,
+        "start": 229,
+        "dur": 1,
+        "syl": "sol"
+      },
+      {
+        "id": 1507,
+        "pitch": 62,
+        "voice": 2,
+        "start": 229,
+        "dur": 1,
+        "syl": "sol"
+      },
+      {
+        "id": 1508,
+        "pitch": 45,
+        "voice": 3,
+        "start": 231,
+        "dur": 1,
+        "syl": "per"
+      },
+      {
+        "id": 1509,
+        "pitch": 57,
+        "voice": 1,
+        "start": 231,
+        "dur": 1,
+        "syl": "per"
+      },
+      {
+        "id": 1510,
+        "pitch": 61,
+        "voice": 2,
+        "start": 231,
+        "dur": 1,
+        "syl": "per"
+      },
+      {
+        "id": 1511,
+        "pitch": 64,
+        "voice": 0,
+        "start": 231,
+        "dur": 1,
+        "syl": "per"
+      },
+      {
+        "id": 1512,
+        "pitch": 50,
+        "voice": 3,
+        "start": 232,
+        "dur": 2,
+        "syl": "a⁣"
+      },
+      {
+        "id": 1513,
+        "pitch": 57,
+        "voice": 1,
+        "start": 232,
+        "dur": 2,
+        "syl": "a⁣"
+      },
+      {
+        "id": 1514,
+        "pitch": 62,
+        "voice": 2,
+        "start": 232,
+        "dur": 2,
+        "syl": "a⁣"
+      },
+      {
+        "id": 1515,
+        "pitch": 65,
+        "voice": 0,
+        "start": 232,
+        "dur": 2,
+        "syl": "a⁣"
+      },
+      {
+        "id": 1516,
+        "pitch": 45,
+        "voice": 3,
+        "start": 234,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1517,
+        "pitch": 57,
+        "voice": 1,
+        "start": 234,
+        "dur": 2,
+        "syl": "mo⁣"
+      },
+      {
+        "id": 1518,
+        "pitch": 61,
+        "voice": 2,
+        "start": 234,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1519,
+        "pitch": 64,
+        "voice": 0,
+        "start": 234,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1520,
+        "pitch": 50,
+        "voice": 3,
+        "start": 236,
+        "dur": 1,
+        "syl": "mo⁣"
+      },
+      {
+        "id": 1521,
+        "pitch": 57,
+        "voice": 1,
+        "start": 236,
+        "dur": 1,
+        "syl": "re,"
+      },
+      {
+        "id": 1522,
+        "pitch": 62,
+        "voice": 0,
+        "start": 236,
+        "dur": 1.5,
+        "syl": "mo⁣"
+      },
+      {
+        "id": 1523,
+        "pitch": 62,
+        "voice": 2,
+        "start": 236,
+        "dur": 1,
+        "syl": "mo⁣"
+      },
+      {
+        "id": 1524,
+        "pitch": 50,
+        "voice": 3,
+        "start": 237,
+        "dur": 1,
+        "syl": "re,"
+      },
+      {
+        "id": 1525,
+        "pitch": 57,
+        "voice": 1,
+        "start": 237,
+        "dur": 1,
+        "syl": "per"
+      },
+      {
+        "id": 1526,
+        "pitch": 60,
+        "voice": 2,
+        "start": 237,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1527,
+        "pitch": 59,
+        "voice": 2,
+        "start": 237.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1528,
+        "pitch": 64,
+        "voice": 0,
+        "start": 237.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1529,
+        "pitch": 57,
+        "voice": 2,
+        "start": 238,
+        "dur": 1,
+        "syl": "~"
+      },
+      {
+        "id": 1530,
+        "pitch": 62,
+        "voice": 1,
+        "start": 238,
+        "dur": 1,
+        "syl": "a⁣"
+      },
+      {
+        "id": 1531,
+        "pitch": 65,
+        "voice": 0,
+        "start": 238,
+        "dur": 1,
+        "syl": "~"
+      },
+      {
+        "id": 1532,
+        "pitch": 52,
+        "voice": 3,
+        "start": 239,
+        "dur": 1,
+        "syl": "per"
+      },
+      {
+        "id": 1533,
+        "pitch": 55,
+        "voice": 2,
+        "start": 239,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1534,
+        "pitch": 59,
+        "voice": 1,
+        "start": 239,
+        "dur": 1,
+        "syl": "~"
+      },
+      {
+        "id": 1535,
+        "pitch": 64,
+        "voice": 0,
+        "start": 239,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1536,
+        "pitch": 48,
+        "voice": 3,
+        "start": 240,
+        "dur": 1,
+        "syl": "a⁣"
+      },
+      {
+        "id": 1537,
+        "pitch": 60,
+        "voice": 1,
+        "start": 240,
+        "dur": 1,
+        "syl": "~"
+      },
+      {
+        "id": 1538,
+        "pitch": 53,
+        "voice": 2,
+        "start": 240.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1539,
+        "pitch": 50,
+        "voice": 3,
+        "start": 241,
+        "dur": 1,
+        "syl": "~"
+      },
+      {
+        "id": 1540,
+        "pitch": 52,
+        "voice": 2,
+        "start": 241,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1541,
+        "pitch": 57,
+        "voice": 1,
+        "start": 241,
+        "dur": 1,
+        "syl": "~"
+      },
+      {
+        "id": 1542,
+        "pitch": 62,
+        "voice": 0,
+        "start": 241,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1543,
+        "pitch": 50,
+        "voice": 2,
+        "start": 241.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1544,
+        "pitch": 45,
+        "voice": 3,
+        "start": 242,
+        "dur": 2,
+        "syl": "mo⁣"
+      },
+      {
+        "id": 1545,
+        "pitch": 52,
+        "voice": 2,
+        "start": 242,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1546,
+        "pitch": 57,
+        "voice": 1,
+        "start": 242,
+        "dur": 2,
+        "syl": "mo⁣"
+      },
+      {
+        "id": 1547,
+        "pitch": 61,
+        "voice": 0,
+        "start": 243,
+        "dur": 1,
+        "syl": "~"
+      },
+      {
+        "id": 1548,
+        "pitch": 50,
+        "voice": 2,
+        "start": 244,
+        "dur": 8,
+        "syl": "re."
+      },
+      {
+        "id": 1549,
+        "pitch": 50,
+        "voice": 3,
+        "start": 244,
+        "dur": 8,
+        "syl": "re."
+      },
+      {
+        "id": 1550,
+        "pitch": 57,
+        "voice": 1,
+        "start": 244,
+        "dur": 8,
+        "syl": "re."
+      },
+      {
+        "id": 1551,
+        "pitch": 62,
+        "voice": 0,
+        "start": 244,
+        "dur": 8,
+        "syl": "re."
+      },
+      {
+        "id": 1552,
+        "pitch": 53,
+        "voice": 3,
+        "start": 252,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1553,
+        "pitch": 60,
+        "voice": 2,
+        "start": 252,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1554,
+        "pitch": 65,
+        "voice": 1,
+        "start": 252,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1555,
+        "pitch": 69,
+        "voice": 0,
+        "start": 252,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1556,
+        "pitch": 55,
+        "voice": 3,
+        "start": 256,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1557,
+        "pitch": 59,
+        "voice": 2,
+        "start": 256,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1558,
+        "pitch": 62,
+        "voice": 1,
+        "start": 256,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1559,
+        "pitch": 67,
+        "voice": 0,
+        "start": 256,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1560,
+        "pitch": 50,
+        "voice": 3,
+        "start": 258,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1561,
+        "pitch": 57,
+        "voice": 2,
+        "start": 258,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1562,
+        "pitch": 62,
+        "voice": 1,
+        "start": 258,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1563,
+        "pitch": 65,
+        "voice": 0,
+        "start": 258,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1564,
+        "pitch": 59,
+        "voice": 2,
+        "start": 259.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1565,
+        "pitch": 48,
+        "voice": 3,
+        "start": 260,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1566,
+        "pitch": 55,
+        "voice": 1,
+        "start": 260,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1567,
+        "pitch": 60,
+        "voice": 2,
+        "start": 260,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1568,
+        "pitch": 64,
+        "voice": 0,
+        "start": 260,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1569,
+        "pitch": 43,
+        "voice": 3,
+        "start": 263,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1570,
+        "pitch": 59,
+        "voice": 2,
+        "start": 263,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1571,
+        "pitch": 62,
+        "voice": 1,
+        "start": 263,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1572,
+        "pitch": 67,
+        "voice": 0,
+        "start": 263,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1573,
+        "pitch": 43,
+        "voice": 3,
+        "start": 264,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1574,
+        "pitch": 59,
+        "voice": 2,
+        "start": 264,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1575,
+        "pitch": 62,
+        "voice": 1,
+        "start": 264,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1576,
+        "pitch": 67,
+        "voice": 0,
+        "start": 264,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1577,
+        "pitch": 43,
+        "voice": 3,
+        "start": 265,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1578,
+        "pitch": 59,
+        "voice": 2,
+        "start": 265,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1579,
+        "pitch": 62,
+        "voice": 1,
+        "start": 265,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1580,
+        "pitch": 67,
+        "voice": 0,
+        "start": 265,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1581,
+        "pitch": 43,
+        "voice": 3,
+        "start": 265.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1582,
+        "pitch": 59,
+        "voice": 2,
+        "start": 265.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1583,
+        "pitch": 62,
+        "voice": 1,
+        "start": 265.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1584,
+        "pitch": 67,
+        "voice": 0,
+        "start": 265.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1585,
+        "pitch": 50,
+        "voice": 3,
+        "start": 266,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1586,
+        "pitch": 57,
+        "voice": 2,
+        "start": 266,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1587,
+        "pitch": 62,
+        "voice": 1,
+        "start": 266,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1588,
+        "pitch": 66,
+        "voice": 0,
+        "start": 266,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1589,
+        "pitch": 50,
+        "voice": 3,
+        "start": 267,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1590,
+        "pitch": 57,
+        "voice": 2,
+        "start": 267,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1591,
+        "pitch": 62,
+        "voice": 1,
+        "start": 267,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1592,
+        "pitch": 66,
+        "voice": 0,
+        "start": 267,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1593,
+        "pitch": 43,
+        "voice": 3,
+        "start": 268,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1594,
+        "pitch": 55,
+        "voice": 2,
+        "start": 268,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1595,
+        "pitch": 62,
+        "voice": 1,
+        "start": 268,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1596,
+        "pitch": 67,
+        "voice": 0,
+        "start": 268,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1597,
+        "pitch": 43,
+        "voice": 3,
+        "start": 270,
+        "dur": 1,
+        "syl": "re"
+      },
+      {
+        "id": 1598,
+        "pitch": 55,
+        "voice": 2,
+        "start": 270,
+        "dur": 1,
+        "syl": "re"
+      },
+      {
+        "id": 1599,
+        "pitch": 62,
+        "voice": 1,
+        "start": 270,
+        "dur": 1,
+        "syl": "re"
+      },
+      {
+        "id": 1600,
+        "pitch": 67,
+        "voice": 0,
+        "start": 270,
+        "dur": 1,
+        "syl": "re"
+      },
+      {
+        "id": 1601,
+        "pitch": 43,
+        "voice": 3,
+        "start": 271,
+        "dur": 1,
+        "syl": "Che"
+      },
+      {
+        "id": 1602,
+        "pitch": 55,
+        "voice": 2,
+        "start": 271,
+        "dur": 1,
+        "syl": "Che"
+      },
+      {
+        "id": 1603,
+        "pitch": 62,
+        "voice": 1,
+        "start": 271,
+        "dur": 1,
+        "syl": "Che"
+      },
+      {
+        "id": 1604,
+        "pitch": 67,
+        "voice": 0,
+        "start": 271,
+        "dur": 1,
+        "syl": "Che"
+      },
+      {
+        "id": 1605,
+        "pitch": 48,
+        "voice": 3,
+        "start": 272,
+        "dur": 1,
+        "syl": "tie⁠⁣"
+      },
+      {
+        "id": 1606,
+        "pitch": 55,
+        "voice": 2,
+        "start": 272,
+        "dur": 1,
+        "syl": "tie⁠⁣"
+      },
+      {
+        "id": 1607,
+        "pitch": 64,
+        "voice": 1,
+        "start": 272,
+        "dur": 1,
+        "syl": "tie⁠⁣"
+      },
+      {
+        "id": 1608,
+        "pitch": 67,
+        "voice": 0,
+        "start": 272,
+        "dur": 1,
+        "syl": "tie⁠⁣"
+      },
+      {
+        "id": 1609,
+        "pitch": 48,
+        "voice": 3,
+        "start": 273,
+        "dur": 1,
+        "syl": "ne"
+      },
+      {
+        "id": 1610,
+        "pitch": 55,
+        "voice": 2,
+        "start": 273,
+        "dur": 1,
+        "syl": "ne"
+      },
+      {
+        "id": 1611,
+        "pitch": 64,
+        "voice": 1,
+        "start": 273,
+        "dur": 1,
+        "syl": "ne"
+      },
+      {
+        "id": 1612,
+        "pitch": 67,
+        "voice": 0,
+        "start": 273,
+        "dur": 1,
+        "syl": "ne"
+      },
+      {
+        "id": 1613,
+        "pitch": 48,
+        "voice": 3,
+        "start": 274,
+        "dur": 1,
+        "syl": "lon⁣"
+      },
+      {
+        "id": 1614,
+        "pitch": 60,
+        "voice": 2,
+        "start": 274,
+        "dur": 1,
+        "syl": "lon⁣"
+      },
+      {
+        "id": 1615,
+        "pitch": 64,
+        "voice": 1,
+        "start": 274,
+        "dur": 1,
+        "syl": "lon⁣"
+      },
+      {
+        "id": 1616,
+        "pitch": 67,
+        "voice": 0,
+        "start": 274,
+        "dur": 1,
+        "syl": "lon⁣"
+      },
+      {
+        "id": 1617,
+        "pitch": 48,
+        "voice": 3,
+        "start": 275,
+        "dur": 1,
+        "syl": "go"
+      },
+      {
+        "id": 1618,
+        "pitch": 60,
+        "voice": 2,
+        "start": 275,
+        "dur": 1,
+        "syl": "go"
+      },
+      {
+        "id": 1619,
+        "pitch": 64,
+        "voice": 1,
+        "start": 275,
+        "dur": 1,
+        "syl": "go"
+      },
+      {
+        "id": 1620,
+        "pitch": 67,
+        "voice": 0,
+        "start": 275,
+        "dur": 1,
+        "syl": "go"
+      },
+      {
+        "id": 1621,
+        "pitch": 48,
+        "voice": 3,
+        "start": 276,
+        "dur": 12,
+        "syl": "ve⁠r⁣"
+      },
+      {
+        "id": 1622,
+        "pitch": 60,
+        "voice": 2,
+        "start": 276,
+        "dur": 1.5,
+        "syl": "ve⁠r⁣"
+      },
+      {
+        "id": 1623,
+        "pitch": 64,
+        "voice": 1,
+        "start": 276,
+        "dur": 2,
+        "syl": "ve⁠r⁣"
+      },
+      {
+        "id": 1624,
+        "pitch": 67,
+        "voice": 0,
+        "start": 276,
+        "dur": 12,
+        "syl": "ve⁠r⁣"
+      },
+      {
+        "id": 1625,
+        "pitch": 62,
+        "voice": 2,
+        "start": 277.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1626,
+        "pitch": 60,
+        "voice": 1,
+        "start": 278,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1627,
+        "pitch": 64,
+        "voice": 2,
+        "start": 278,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1628,
+        "pitch": 62,
+        "voice": 1,
+        "start": 279.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1629,
+        "pitch": 60,
+        "voice": 2,
+        "start": 280,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1630,
+        "pitch": 64,
+        "voice": 1,
+        "start": 280,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1631,
+        "pitch": 62,
+        "voice": 2,
+        "start": 281.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1632,
+        "pitch": 60,
+        "voice": 1,
+        "start": 282,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1633,
+        "pitch": 64,
+        "voice": 2,
+        "start": 282,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1634,
+        "pitch": 62,
+        "voice": 1,
+        "start": 283.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1635,
+        "pitch": 60,
+        "voice": 2,
+        "start": 284,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1636,
+        "pitch": 64,
+        "voice": 1,
+        "start": 284,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1637,
+        "pitch": 62,
+        "voice": 2,
+        "start": 285.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1638,
+        "pitch": 60,
+        "voice": 1,
+        "start": 286,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1639,
+        "pitch": 64,
+        "voice": 2,
+        "start": 286,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1640,
+        "pitch": 62,
+        "voice": 1,
+        "start": 287.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1641,
+        "pitch": 48,
+        "voice": 3,
+        "start": 288,
+        "dur": 8,
+        "syl": "so."
+      },
+      {
+        "id": 1642,
+        "pitch": 60,
+        "voice": 2,
+        "start": 288,
+        "dur": 8,
+        "syl": "so."
+      },
+      {
+        "id": 1643,
+        "pitch": 64,
+        "voice": 1,
+        "start": 288,
+        "dur": 8,
+        "syl": "so."
+      },
+      {
+        "id": 1644,
+        "pitch": 67,
+        "voice": 0,
+        "start": 288,
+        "dur": 8,
+        "syl": "so."
+      },
+      {
+        "id": 1645,
+        "pitch": 65,
+        "voice": 1,
+        "start": 296,
+        "dur": 1,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1646,
+        "pitch": 69,
+        "voice": 0,
+        "start": 296,
+        "dur": 1,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1647,
+        "pitch": 65,
+        "voice": 1,
+        "start": 297,
+        "dur": 1,
+        "syl": "le"
+      },
+      {
+        "id": 1648,
+        "pitch": 69,
+        "voice": 0,
+        "start": 297,
+        "dur": 1,
+        "syl": "le"
+      },
+      {
+        "id": 1649,
+        "pitch": 53,
+        "voice": 3,
+        "start": 298,
+        "dur": 1,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1650,
+        "pitch": 60,
+        "voice": 2,
+        "start": 298,
+        "dur": 1,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1651,
+        "pitch": 53,
+        "voice": 3,
+        "start": 299,
+        "dur": 1,
+        "syl": "le"
+      },
+      {
+        "id": 1652,
+        "pitch": 60,
+        "voice": 2,
+        "start": 299,
+        "dur": 1,
+        "syl": "le"
+      },
+      {
+        "id": 1653,
+        "pitch": 65,
+        "voice": 1,
+        "start": 300,
+        "dur": 1,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1654,
+        "pitch": 69,
+        "voice": 0,
+        "start": 300,
+        "dur": 1,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1655,
+        "pitch": 65,
+        "voice": 1,
+        "start": 301,
+        "dur": 1,
+        "syl": "ve"
+      },
+      {
+        "id": 1656,
+        "pitch": 69,
+        "voice": 0,
+        "start": 301,
+        "dur": 1,
+        "syl": "ve"
+      },
+      {
+        "id": 1657,
+        "pitch": 53,
+        "voice": 3,
+        "start": 302,
+        "dur": 1,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1658,
+        "pitch": 60,
+        "voice": 2,
+        "start": 302,
+        "dur": 1,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1659,
+        "pitch": 53,
+        "voice": 3,
+        "start": 303,
+        "dur": 1,
+        "syl": "ve"
+      },
+      {
+        "id": 1660,
+        "pitch": 60,
+        "voice": 2,
+        "start": 303,
+        "dur": 1,
+        "syl": "ve"
+      },
+      {
+        "id": 1661,
+        "pitch": 65,
+        "voice": 1,
+        "start": 304,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1662,
+        "pitch": 69,
+        "voice": 0,
+        "start": 304,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1663,
+        "pitch": 65,
+        "voice": 1,
+        "start": 305,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1664,
+        "pitch": 69,
+        "voice": 0,
+        "start": 305,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1665,
+        "pitch": 53,
+        "voice": 3,
+        "start": 306,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1666,
+        "pitch": 60,
+        "voice": 2,
+        "start": 306,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1667,
+        "pitch": 53,
+        "voice": 3,
+        "start": 307,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1668,
+        "pitch": 60,
+        "voice": 2,
+        "start": 307,
+        "dur": 1,
+        "syl": "lo"
+      },
+      {
+        "id": 1669,
+        "pitch": 65,
+        "voice": 1,
+        "start": 308,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1670,
+        "pitch": 69,
+        "voice": 0,
+        "start": 308,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1671,
+        "pitch": 65,
+        "voice": 1,
+        "start": 309,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1672,
+        "pitch": 69,
+        "voice": 0,
+        "start": 309,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1673,
+        "pitch": 53,
+        "voice": 3,
+        "start": 310,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1674,
+        "pitch": 60,
+        "voice": 2,
+        "start": 310,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1675,
+        "pitch": 53,
+        "voice": 3,
+        "start": 311,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1676,
+        "pitch": 60,
+        "voice": 2,
+        "start": 311,
+        "dur": 1,
+        "syl": "ta"
+      },
+      {
+        "id": 1677,
+        "pitch": 53,
+        "voice": 3,
+        "start": 312,
+        "dur": 0.5,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1678,
+        "pitch": 60,
+        "voice": 2,
+        "start": 312,
+        "dur": 0.5,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1679,
+        "pitch": 65,
+        "voice": 1,
+        "start": 312,
+        "dur": 0.5,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1680,
+        "pitch": 69,
+        "voice": 0,
+        "start": 312,
+        "dur": 0.5,
+        "syl": "Da⁣"
+      },
+      {
+        "id": 1681,
+        "pitch": 53,
+        "voice": 3,
+        "start": 312.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1682,
+        "pitch": 60,
+        "voice": 2,
+        "start": 312.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1683,
+        "pitch": 65,
+        "voice": 1,
+        "start": 312.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1684,
+        "pitch": 69,
+        "voice": 0,
+        "start": 312.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1685,
+        "pitch": 53,
+        "voice": 3,
+        "start": 313,
+        "dur": 0.5,
+        "syl": "da⁣"
+      },
+      {
+        "id": 1686,
+        "pitch": 60,
+        "voice": 2,
+        "start": 313,
+        "dur": 0.5,
+        "syl": "da⁣"
+      },
+      {
+        "id": 1687,
+        "pitch": 65,
+        "voice": 1,
+        "start": 313,
+        "dur": 0.5,
+        "syl": "da⁣"
+      },
+      {
+        "id": 1688,
+        "pitch": 69,
+        "voice": 0,
+        "start": 313,
+        "dur": 0.5,
+        "syl": "da⁣"
+      },
+      {
+        "id": 1689,
+        "pitch": 53,
+        "voice": 3,
+        "start": 313.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1690,
+        "pitch": 60,
+        "voice": 2,
+        "start": 313.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1691,
+        "pitch": 65,
+        "voice": 1,
+        "start": 313.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1692,
+        "pitch": 69,
+        "voice": 0,
+        "start": 313.5,
+        "dur": 0.5,
+        "syl": "le"
+      },
+      {
+        "id": 1693,
+        "pitch": 53,
+        "voice": 3,
+        "start": 314,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1694,
+        "pitch": 60,
+        "voice": 2,
+        "start": 314,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1695,
+        "pitch": 65,
+        "voice": 1,
+        "start": 314,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1696,
+        "pitch": 69,
+        "voice": 0,
+        "start": 314,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1697,
+        "pitch": 53,
+        "voice": 3,
+        "start": 314.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1698,
+        "pitch": 60,
+        "voice": 2,
+        "start": 314.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1699,
+        "pitch": 65,
+        "voice": 1,
+        "start": 314.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1700,
+        "pitch": 69,
+        "voice": 0,
+        "start": 314.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1701,
+        "pitch": 53,
+        "voice": 3,
+        "start": 315,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1702,
+        "pitch": 60,
+        "voice": 2,
+        "start": 315,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1703,
+        "pitch": 65,
+        "voice": 1,
+        "start": 315,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1704,
+        "pitch": 69,
+        "voice": 0,
+        "start": 315,
+        "dur": 0.5,
+        "syl": "be⁣"
+      },
+      {
+        "id": 1705,
+        "pitch": 53,
+        "voice": 3,
+        "start": 315.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1706,
+        "pitch": 60,
+        "voice": 2,
+        "start": 315.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1707,
+        "pitch": 65,
+        "voice": 1,
+        "start": 315.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1708,
+        "pitch": 69,
+        "voice": 0,
+        "start": 315.5,
+        "dur": 0.5,
+        "syl": "ve"
+      },
+      {
+        "id": 1709,
+        "pitch": 53,
+        "voice": 3,
+        "start": 316,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1710,
+        "pitch": 60,
+        "voice": 2,
+        "start": 316,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1711,
+        "pitch": 65,
+        "voice": 1,
+        "start": 316,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1712,
+        "pitch": 69,
+        "voice": 0,
+        "start": 316,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1713,
+        "pitch": 53,
+        "voice": 3,
+        "start": 316.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1714,
+        "pitch": 60,
+        "voice": 2,
+        "start": 316.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1715,
+        "pitch": 65,
+        "voice": 1,
+        "start": 316.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1716,
+        "pitch": 69,
+        "voice": 0,
+        "start": 316.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1717,
+        "pitch": 53,
+        "voice": 3,
+        "start": 317,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1718,
+        "pitch": 60,
+        "voice": 2,
+        "start": 317,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1719,
+        "pitch": 65,
+        "voice": 1,
+        "start": 317,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1720,
+        "pitch": 69,
+        "voice": 0,
+        "start": 317,
+        "dur": 0.5,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1721,
+        "pitch": 53,
+        "voice": 3,
+        "start": 317.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1722,
+        "pitch": 60,
+        "voice": 2,
+        "start": 317.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1723,
+        "pitch": 65,
+        "voice": 1,
+        "start": 317.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1724,
+        "pitch": 69,
+        "voice": 0,
+        "start": 317.5,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1725,
+        "pitch": 48,
+        "voice": 3,
+        "start": 318,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1726,
+        "pitch": 60,
+        "voice": 2,
+        "start": 318,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1727,
+        "pitch": 64,
+        "voice": 1,
+        "start": 318,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1728,
+        "pitch": 67,
+        "voice": 0,
+        "start": 318,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1729,
+        "pitch": 48,
+        "voice": 3,
+        "start": 319,
+        "dur": 1,
+        "syl": "ta,"
+      },
+      {
+        "id": 1730,
+        "pitch": 60,
+        "voice": 2,
+        "start": 319,
+        "dur": 1,
+        "syl": "ta,"
+      },
+      {
+        "id": 1731,
+        "pitch": 64,
+        "voice": 1,
+        "start": 319,
+        "dur": 1,
+        "syl": "ta,"
+      },
+      {
+        "id": 1732,
+        "pitch": 67,
+        "voice": 0,
+        "start": 319,
+        "dur": 1,
+        "syl": "ta,"
+      },
+      {
+        "id": 1733,
+        "pitch": 53,
+        "voice": 3,
+        "start": 320,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1734,
+        "pitch": 60,
+        "voice": 2,
+        "start": 320,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1735,
+        "pitch": 65,
+        "voice": 1,
+        "start": 320,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1736,
+        "pitch": 69,
+        "voice": 0,
+        "start": 320,
+        "dur": 4,
+        "syl": "El"
+      },
+      {
+        "id": 1737,
+        "pitch": 55,
+        "voice": 3,
+        "start": 324,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1738,
+        "pitch": 59,
+        "voice": 2,
+        "start": 324,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1739,
+        "pitch": 62,
+        "voice": 1,
+        "start": 324,
+        "dur": 4,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1740,
+        "pitch": 67,
+        "voice": 0,
+        "start": 324,
+        "dur": 2,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1741,
+        "pitch": 50,
+        "voice": 3,
+        "start": 326,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1742,
+        "pitch": 57,
+        "voice": 2,
+        "start": 326,
+        "dur": 1.5,
+        "syl": "~"
+      },
+      {
+        "id": 1743,
+        "pitch": 65,
+        "voice": 0,
+        "start": 326,
+        "dur": 2,
+        "syl": "~"
+      },
+      {
+        "id": 1744,
+        "pitch": 59,
+        "voice": 2,
+        "start": 327.5,
+        "dur": 0.5,
+        "syl": "~"
+      },
+      {
+        "id": 1745,
+        "pitch": 48,
+        "voice": 3,
+        "start": 328,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1746,
+        "pitch": 55,
+        "voice": 1,
+        "start": 328,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1747,
+        "pitch": 60,
+        "voice": 2,
+        "start": 328,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1748,
+        "pitch": 64,
+        "voice": 0,
+        "start": 328,
+        "dur": 2,
+        "syl": "lo,"
+      },
+      {
+        "id": 1749,
+        "pitch": 43,
+        "voice": 3,
+        "start": 331,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1750,
+        "pitch": 59,
+        "voice": 2,
+        "start": 331,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1751,
+        "pitch": 62,
+        "voice": 1,
+        "start": 331,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1752,
+        "pitch": 67,
+        "voice": 0,
+        "start": 331,
+        "dur": 1,
+        "syl": "el"
+      },
+      {
+        "id": 1753,
+        "pitch": 43,
+        "voice": 3,
+        "start": 332,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1754,
+        "pitch": 59,
+        "voice": 2,
+        "start": 332,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1755,
+        "pitch": 62,
+        "voice": 1,
+        "start": 332,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1756,
+        "pitch": 67,
+        "voice": 0,
+        "start": 332,
+        "dur": 1,
+        "syl": "gril⁣"
+      },
+      {
+        "id": 1757,
+        "pitch": 43,
+        "voice": 3,
+        "start": 333,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1758,
+        "pitch": 59,
+        "voice": 2,
+        "start": 333,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1759,
+        "pitch": 62,
+        "voice": 1,
+        "start": 333,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1760,
+        "pitch": 67,
+        "voice": 0,
+        "start": 333,
+        "dur": 0.5,
+        "syl": "lo"
+      },
+      {
+        "id": 1761,
+        "pitch": 43,
+        "voice": 3,
+        "start": 333.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1762,
+        "pitch": 59,
+        "voice": 2,
+        "start": 333.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1763,
+        "pitch": 62,
+        "voice": 1,
+        "start": 333.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1764,
+        "pitch": 67,
+        "voice": 0,
+        "start": 333.5,
+        "dur": 0.5,
+        "syl": "è"
+      },
+      {
+        "id": 1765,
+        "pitch": 50,
+        "voice": 3,
+        "start": 334,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1766,
+        "pitch": 57,
+        "voice": 2,
+        "start": 334,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1767,
+        "pitch": 62,
+        "voice": 1,
+        "start": 334,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1768,
+        "pitch": 66,
+        "voice": 0,
+        "start": 334,
+        "dur": 1,
+        "syl": "bon"
+      },
+      {
+        "id": 1769,
+        "pitch": 50,
+        "voice": 3,
+        "start": 335,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1770,
+        "pitch": 57,
+        "voice": 2,
+        "start": 335,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1771,
+        "pitch": 62,
+        "voice": 1,
+        "start": 335,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1772,
+        "pitch": 66,
+        "voice": 0,
+        "start": 335,
+        "dur": 1,
+        "syl": "can⁣"
+      },
+      {
+        "id": 1773,
+        "pitch": 43,
+        "voice": 3,
+        "start": 336,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1774,
+        "pitch": 55,
+        "voice": 2,
+        "start": 336,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1775,
+        "pitch": 62,
+        "voice": 1,
+        "start": 336,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1776,
+        "pitch": 67,
+        "voice": 0,
+        "start": 336,
+        "dur": 2,
+        "syl": "to⁣"
+      },
+      {
+        "id": 1777,
+        "pitch": 43,
+        "voice": 3,
+        "start": 338,
+        "dur": 2,
+        "syl": "re."
+      },
+      {
+        "id": 1778,
+        "pitch": 55,
+        "voice": 2,
+        "start": 338,
+        "dur": 2,
+        "syl": "re."
+      },
+      {
+        "id": 1779,
+        "pitch": 62,
+        "voice": 1,
+        "start": 338,
+        "dur": 2,
+        "syl": "re."
+      },
+      {
+        "id": 1780,
+        "pitch": 67,
+        "voice": 0,
+        "start": 338,
+        "dur": 2,
+        "syl": "re."
+      }
+    ],
+    "bpm": 225,
+    "lyrics": "El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril_-lo, el gril-lo è bon can-to-re. Ma non fa co-mo gli al-tri‿o-cel-li Co-me li han can-ta-to‿un po-co, Van de fat-to_ in al-tro lo-co, Sem-pre el gril-lo sta pur sal-do, Quan-do la ma-gior el cal-do al-hor can-ta sol per a_-mo_____-re. El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril_-lo, el gril-lo è bon can-to-re.",
+    "grid": 1,
+    "meter": {
+      "num": 4,
+      "den": 4
+    },
+    "tool": "pen",
+    "selected": [],
+    "preset": "empty",
+    "loop": false,
+    "white": false,
+    "vib": {
+      "rit": 0.2,
+      "sal": 0.8,
+      "rate0": 4.5,
+      "salR": 1
+    },
+    "uma": {
+      "fiato": 0.5,
+      "tono": 0.5,
+      "tempo": 0.8,
+      "vibr": 0.35
+    },
+    "riv": {
+      "quanto": 0.3,
+      "durata": 1.8,
+      "chiaro": 0.5
+    },
+    "accPan": 0,
+    "vibC": 42,
+    "tutto": true,
+    "vz": null,
+    "ghost": true,
+    "showDiss": false,
+    "keyOverride": null,
+    "octBase": 48,
+    "drawer": "mixer",
+    "noFace": true,
+    "voices": [
+      {
+        "id": 0,
+        "name": "Cantus",
+        "ch": 1,
+        "body": "female",
+        "mute": false,
+        "solo": false,
+        "gain": 0.38,
+        "lyrics": "El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril_-lo, el gril-lo è bon can-to-re. Ma non fa co-mo gli al-tri‿o-cel-li Co-me li han can-ta-to‿un po-co, Van de fat-to_ in al-tro lo-co, Sem-pre el gril-lo sta pur sal-do, Quan-do la ma-gior el cal-do al-hor can-ta sol per a_-mo_____-re. El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril_-lo, el gril-lo è bon can-to-re.",
+        "pan": 0,
+        "dist": 0.37
+      },
+      {
+        "id": 1,
+        "name": "Altus",
+        "ch": 2,
+        "body": "soprano",
+        "mute": false,
+        "solo": false,
+        "gain": 0.41,
+        "lyrics": "El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver________-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver________-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril-lo, el gril-lo è bon can-to-re. Ma non fa co-mo gli al-tri‿o-cel-li Co-me li han can-ta-to‿un po-co, Van de fat-to_ in al-tro lo-co Sem-pre el gril-lo sta pur sal-do, Quan-do la ma-gior el cal-do al-hor can-ta sol per a-mo-re, per a___-mo-re. El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver________-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril-lo, el gril-lo è bon can-to-re.",
+        "pan": -0.78,
+        "dist": 0.08
+      },
+      {
+        "id": 2,
+        "name": "Tenor",
+        "ch": 3,
+        "body": "male",
+        "mute": false,
+        "solo": false,
+        "gain": 0.33,
+        "lyrics": "El gril__-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver________-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril__-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver________-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril__-lo, el gril-lo è bon can-to-re. Ma non fa co-mo gli al-tri‿o-cel-li Co-me li han can-ta-to‿un po-co, Van de fat-to_ in al-tro lo-co Sem-pre el gril-lo sta pur sal-do, Quan-do la ma-gior_ el cal-do al-hor can-ta sol per a_-mo________-re. El gril__-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver________-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril__-lo, el gril-lo è bon can-to-re.",
+        "pan": 0.81,
+        "dist": 0.36
+      },
+      {
+        "id": 3,
+        "name": "Bassus",
+        "ch": 4,
+        "body": "male",
+        "mute": false,
+        "solo": false,
+        "gain": 0.3,
+        "lyrics": "El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril_-lo, el gril-lo è bon can-to-re. Ma non fa co-mo gli al-tri‿o-cel-li Co-me li_ han can-ta-to‿un po-co, Van de fat-to_ in al-tro lo-co Sem-pre el_ gril-lo sta pur sal-do, Quan-do la ma-gior el cal-do al-hor can-ta sol per a_-mo-re, per a_-mo-re. El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril_-lo, el gril-lo è bon can-to-re.",
+        "pan": 0.4,
+        "dist": 0.79
+      }
+    ],
+    "voice": 0,
+    "lyrics2": "El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver________-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver________-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril-lo, el gril-lo è bon can-to-re. Ma non fa co-mo gli al-tri‿o-cel-li Co-me li han can-ta-to‿un po-co, Van de fat-to_ in al-tro lo-co Sem-pre el gril-lo sta pur sal-do, Quan-do la ma-gior el cal-do al-hor can-ta sol per a-mo-re, per a___-mo-re. El gril_-lo, el gril-lo è bon can-to-re Che tie-ne lon-go ver________-so. Da-le be-ve gril-lo can-ta Da-le da-le be-ve be-ve gril-lo gril-lo can-ta, El gril-lo, el gril-lo è bon can-to-re.",
+    "body2": "soprano",
+    "mute": [
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "app": {
+    "started": true,
+    "starting": false,
+    "startError": null,
+    "lightAudio": false,
+    "overloaded": false,
+    "body": {
+      "female": 1,
+      "child": 0,
+      "lirica": 1
+    },
+    "source": {
+      "f0": 205,
+      "glide": 0.06,
+      "pressure": 7.2,
+      "breathiness": 0.07425136566162109,
+      "tension": 0.5,
+      "fry": 0,
+      "roughness": 0.1,
+      "vibratoDepth": 0,
+      "vibratoRate": 5.7,
+      "drift": 5,
+      "voiced": true,
+      "brightness": 0.25
+    },
+    "artic": {
+      "jaw": 0.6,
+      "tbX": 2.9,
+      "tbY": 6.85,
+      "ttX": 6.241412821929657,
+      "ttY": 6.810460479056529,
+      "ttCurl": 0,
+      "root": 0,
+      "lipAp": 0.7,
+      "lipProt": 0.2,
+      "lipWidth": 0.5,
+      "labiodental": 0,
+      "velum": -0.15,
+      "larynx": 0,
+      "epilarynx": 0.7029948234558105,
+      "ventricular": 0,
+      "lateral": 0,
+      "dorsum": 0
+    },
+    "tipFree": true,
+    "volume": 0.42,
+    "hold": false,
+    "heldNotes": [],
+    "view": {
+      "pressure": true,
+      "particles": true,
+      "grid": false,
+      "calipers": true,
+      "threeD": false
+    },
+    "mode": "seq",
+    "unlocked": true,
+    "role": "teacher",
+    "askUnlock": null,
+    "creature": "songbird",
+    "cparams": {},
+    "keyCall": null,
+    "beat": {
+      "steps": [
+        {
+          "id": "B"
+        },
+        null,
+        {
+          "id": "t"
+        },
+        null,
+        {
+          "id": "Pf"
+        },
+        null,
+        {
+          "id": "t"
+        },
+        null,
+        {
+          "id": "B"
+        },
+        null,
+        {
+          "id": "t"
+        },
+        null,
+        {
+          "id": "Pf"
+        },
+        null,
+        {
+          "id": "t"
+        },
+        null
+      ],
+      "bpm": 96,
+      "swing": 0,
+      "playing": false,
+      "preset": "Boots and cats",
+      "follow": true,
+      "following": false,
+      "hostBpm": 0
+    },
+    "mic": true,
+    "bassNote": 40,
+    "midi": {
+      "status": "off",
+      "inputs": []
+    }
+  }
+}
