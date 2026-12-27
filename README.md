@@ -82,6 +82,7 @@ In short: a voice chooser at start-up, a multi-voice sequencer with realistic vo
 
 ## Licenza / License
 
-**Italiano.** Nel suo insieme questa versione è distribuita con licenza **GNU GPL v3**: vedi [LICENSE](LICENSE). Il codice originale di CHIMERA resta © 2026 Jameson Hodge con licenza MIT: vedi [LICENSE-CHIMERA-MIT](LICENSE-CHIMERA-MIT), che deve essere conservato. Il sorgente del motore di armonizzazione è in [`analisi/motore/`](analisi/motore/).
+**Italiano.** Nel suo insieme questa versione è distribuita con licenza **GNU GPL v3**: vedi [LICENSE](LICENSE). Il codice originale di CHIMERA resta © 2026 Jameson Hodge con licenza MIT: vedi [LICENSE-CHIMERA-MIT](LICENSE-CHIMERA-MIT), che deve essere conservato. Il sorgente del motore di armonizzazione è in [`analisi/motore/`](analisi/motore/), la pronuncia italiana adattata delle voci, la voce SOPRANO, e tutti i parametri ulteriori rispetto alla versione originale di CHIMERA sono sotto licenza MIT © 2026 Simone De Lorenzis
 
-**English.** This version as a whole is distributed under the **GNU GPL v3**: see [LICENSE](LICENSE). The original CHIMERA code remains © 2026 Jameson Hodge under the MIT License: see [LICENSE-CHIMERA-MIT](LICENSE-CHIMERA-MIT), which must be kept. The harmonisation engine source is in [`analisi/motore/`](analisi/motore/).
+**English.** This version as a whole is distributed under the **GNU GPL v3**: see [LICENSE](LICENSE). The original CHIMERA code remains © 2026 Jameson Hodge under the MIT License: see [LICENSE-CHIMERA-MIT](LICENSE-CHIMERA-MIT), which must be kept. The harmonisation engine source is in [`analisi/motore/`](analisi/motore/). 
+The adapted Italian pronunciation of the voices, the SOPRANO voice, and all additional parameters beyond the original version of CHIMERA are licensed under the MIT License © 2026 Simone De Lorenzis
