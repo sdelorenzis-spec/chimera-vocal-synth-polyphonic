@@ -18,7 +18,7 @@ CHIMERA, versione polifonica per la scuola: si scrive una melodia su una griglia
 ## All'apertura
 
 - Una maschera chiede **con quale voce cantare**: Bambino, Donna o Uomo.
-- Dalla stessa maschera si può **aprire un file** (JSON o MIDI) o sbloccare la **modalità docente**: in entrambi i casi la domanda sparisce.
+- Dalla stessa maschera si può **aprire un file** (JSON, MIDI o spartito MusicXML) o sbloccare la **modalità docente**: in entrambi i casi la domanda sparisce.
 - Si comincia **sempre da una pagina vuota**. Se la pagina è stata chiusa per sbaglio, l'ultimo brano si può recuperare dalla stessa maschera.
 
 ## Voci
@@ -31,6 +31,15 @@ CHIMERA, versione polifonica per la scuola: si scrive una melodia su una griglia
 - **Zoom verticale** (↕ − e ↕ +), con il lucchetto aperto: righe più alte. Si sale e si scende con la rotella o trascinando i nomi delle note; le note fuori vista lasciano un filo di colore sul bordo.
 - Con il lucchetto chiuso si ascolta solo la voce scelta, anche se il file ne contiene altre.
 - Mixer: volume, muto, solo, timbro e indicatore di livello per ogni voce.
+- Timbri: *Uomo*, *Donna*, *Soprano*, *Bambino*. **Soprano** è una voce lirica leggera, regolata sulle misure di una cantante vera: salendo crescono insieme fiato e squillo, e dal Do5 le vocali strette si aprono. Ha un vibrato e una naturalezza propri, che valgono finché il docente non accende i suoi. Si sceglie dal Mixer; con *Play*, *Sing* e la *Faccia* suona in modo diverso, più vicino a *Donna*.
+- **Naturalezza** (solo docente, pannello Voce), spenta all'inizio, con quattro cursori:
+  - *Fiato*: la frase cresce e si spegne, le note lunghe si gonfiano e calano.
+  - *Intonazione*: l'attacco raggiunge la nota da poco sotto, con minime differenze fra le note.
+  - *Attacchi*: ogni voce anticipa o ritarda di pochi millesimi, in modo diverso dalle altre.
+  - *Vibrato libero*: ogni voce ha velocità, partenza e ampiezza un po' diverse, così i vibrati non oscillano in sincrono.
+  - Il risultato è uguale a ogni ascolto e si salva con il progetto.
+- **Posizione delle voci** (solo docente, pannello Mixer): un cerchietto per voce, da trascinare verso destra o sinistra e più vicino o più lontano; anche l'accompagnamento si può spostare. *A coro* apre le voci da sinistra a destra, *Al centro* le riunisce; doppio clic su un cerchietto per rimetterlo al centro. L'alunno con il lucchetto chiuso ascolta la sua voce sempre al centro.
+- **Riverbero delle voci** (solo docente, pannello Mixer), spento all'inizio: *Stanza*, *Sala* o *Chiesa*, con quantità, durata e timbro regolabili. Le voci lontane ne prendono di più. Sui computer lenti la coda è al massimo di 2 secondi.
 - **Curva del vibrato** (solo docente, pannello Voce): dopo quanto comincia, in quanto tempo raggiunge l'ampiezza, da che velocità parte e in quanto tempo si stabilizza. Si salva con il progetto.
 
 ## Scrivere la melodia
@@ -54,6 +63,7 @@ CHIMERA, versione polifonica per la scuola: si scrive una melodia su una griglia
 - **Testo ←** e **Testo →**: spostano le sillabe di un posto, dalla nota scelta in poi.
 - Spazio e trattino separano le sillabe; il segno `+` ne unisce più d'una sotto la stessa nota.
 - **Vocali aperte e chiuse**: in italiano "e" e "o" sono scelte da sole sulla parola intera, con regole ed eccezioni (*bèllo*, *cuòre*, ma *sera*, *sole*). Per questo le sillabe di una parola vanno unite dal trattino (*bel-la*), non separate da uno spazio. Per decidere a mano si scrive l'accento: *è, ò* aperte; *é, ó* chiuse.
+- **S fra due vocali**: *sonora* in italiano (*rosa*, *tesoro*), *dolce*, cioè sorda e morbida, in latino (*miserere*) e nelle parole composte (*stasera*). Il latino è riconosciuto dal testo. Per cambiarla a mano: scegliere la nota e premere *S dolce* / *S sonora*.
 - **Doppie**: *fac-cia* e *fa-ccia* suonano allo stesso modo, con la consonante trattenuta prima della vocale; la divisione proposta è quella ortografica.
 - **Note veloci**: le consonanti si accorciano in proporzione alla nota, così le vocali restano chiare.
 - Conteggio di sillabe e note.
@@ -84,6 +94,11 @@ CHIMERA, versione polifonica per la scuola: si scrive una melodia su una griglia
 ## File
 
 - MIDI: importazione a più voci ed esportazione. Si aprono sempre tutte le voci e si parte da quella che entra per prima. Il timbro, Uomo o Donna, è scelto dal registro di ogni voce; il metro è letto dal file, se è uno solo.
+- **Spartiti MusicXML** (`.mxl`, `.musicxml`), per esempio da MuseScore, Sibelius o CPDL: si aprono con voci, parole, trattini e melismi.
+  - Ritornelli, prima e seconda volta, *da capo al Fine* e strofe scritte sotto un ritornello sono disposti per esteso.
+  - I valori lunghi della musica antica (minime e brevi) sono dimezzati.
+  - Due vocali unite sulla stessa nota (*tri‿o*) restano insieme se si cantano in una sillaba; altrimenti la nota si divide (*lo‿è*).
+  - Limiti: un solo metro per brano; le strofe senza ritornello scritto non sono inserite, tranne la prima; niente abbellimenti; se c'è una parte cantata, quelle senza parole (pianoforte) restano fuori. Quando capita, un avviso lo dice.
 - JSON: salvataggio e riapertura del progetto completo.
 
 ## Adattamento al computer
